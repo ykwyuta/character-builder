@@ -2,6 +2,7 @@
   "use strict";
 
   var DATA = window.CHARACTER_DATA;
+  var TPL = window.CHARACTER_TEMPLATES || { sections: [], templates: [] };
   var STORAGE_KEY = "character-builder:v1";
   var IMAGE_EXTS = ["webp", "png", "jpg"];
 
@@ -147,6 +148,22 @@
 
   function renderBuilder() {
     var nav = $("groupnav");
+    if (TPL.templates.length) {
+      var intro = document.createElement("section");
+      intro.className = "tpl-intro";
+      intro.innerHTML =
+        '<div><h2>テンプレートから始める</h2><p>よくある組み合わせ ' + TPL.templates.length +
+        ' 種類から選んで、気になる項目だけ変えられます。</p></div>';
+      var tb = document.createElement("button");
+      tb.type = "button";
+      tb.className = "btn btn-primary";
+      tb.id = "btn-templates";
+      tb.setAttribute("aria-haspopup", "dialog");
+      tb.textContent = "テンプレートを見る";
+      tb.addEventListener("click", openTemplates);
+      intro.appendChild(tb);
+      builder.appendChild(intro);
+    }
     DATA.groups.forEach(function (g) {
       var link = document.createElement("a");
       link.href = "#group-" + g.id;
@@ -256,6 +273,10 @@
     $("picker-zoom").hidden = c.type !== "image";
     picker.dataset.type = c.type;
     renderPickerOptions();
+    showDialog();
+  }
+
+  function showDialog() {
     if (typeof picker.showModal === "function") picker.showModal();
     else picker.setAttribute("open", "");
     document.documentElement.classList.add("no-scroll");
@@ -274,7 +295,82 @@
     document.documentElement.classList.remove("no-scroll");
     if (pickerHistory && !fromPop) { pickerHistory = false; history.back(); }
     pickerHistory = false;
-    if (currentCat) fieldButtons[currentCat.id].focus({ preventScroll: true });
+    var back = currentCat ? fieldButtons[currentCat.id] : $("btn-templates");
+    if (back) back.focus({ preventScroll: true });
+  }
+
+  /* ---------- テンプレート ---------- */
+  var THUMB_CATS = ["hairstyle", "tops", "outer", "bottoms"];
+  var DOT_CATS = ["hairColor", "eyeColor", "mainColor", "subColor"];
+
+  function openTemplates() {
+    currentCat = null;
+    $("picker-title").textContent = "テンプレート集";
+    $("picker-hint").textContent = "選ぶと全項目に反映されます。あとから1項目ずつ変更できます。";
+    $("picker-hint").hidden = false;
+    $("picker-foot").hidden = true;
+    $("picker-zoom").hidden = true;
+    picker.dataset.type = "template";
+    pickerBody.textContent = "";
+    TPL.sections.forEach(function (sec) {
+      var items = TPL.templates.filter(function (t) { return t.section === sec.id; });
+      if (!items.length) return;
+      var h = document.createElement("h3");
+      h.className = "options-section";
+      h.textContent = sec.label;
+      pickerBody.appendChild(h);
+      var list = document.createElement("div");
+      list.className = "options options-template";
+      items.forEach(function (t) { list.appendChild(templateCard(t)); });
+      pickerBody.appendChild(list);
+    });
+    showDialog();
+  }
+
+  function templateCard(t) {
+    var vals = sanitize(t.values);
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "option tpl-card";
+    var mosaic = document.createElement("span");
+    mosaic.className = "tpl-mosaic";
+    THUMB_CATS.forEach(function (cid) {
+      var c = catById[cid], o = c.optById[vals[cid]];
+      if (o && !o.none && mosaic.children.length < 3) mosaic.appendChild(makeVisual(c, o));
+    });
+    b.appendChild(mosaic);
+    var dots = document.createElement("span");
+    dots.className = "tpl-dots";
+    DOT_CATS.forEach(function (cid) {
+      var c = catById[cid], o = c.optById[vals[cid]];
+      if (!o) return;
+      var d = document.createElement("span");
+      d.style.background = o.hex;
+      d.title = c.label + "：" + o.label;
+      dots.appendChild(d);
+    });
+    var label = document.createElement("span");
+    label.className = "option-label";
+    label.textContent = t.label;
+    var desc = document.createElement("span");
+    desc.className = "option-desc";
+    desc.textContent = t.desc || "";
+    var text = document.createElement("span");
+    text.className = "tpl-text";
+    text.appendChild(label);
+    text.appendChild(dots);
+    text.appendChild(desc);
+    b.appendChild(text);
+    b.addEventListener("click", function () { applyTemplate(t); });
+    return b;
+  }
+
+  function applyTemplate(t) {
+    if (Object.keys(state).length && !confirm("「" + t.label + "」を読み込みます。今の選択は置き換えられます。よろしいですか？")) return;
+    state = sanitize(t.values);
+    commit();
+    closePicker();
+    toast("「" + t.label + "」を読み込みました");
   }
 
   function renderPickerOptions() {

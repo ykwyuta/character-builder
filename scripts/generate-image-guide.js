@@ -12,7 +12,9 @@ const vm = require("vm");
 const root = path.join(__dirname, "..");
 const ctx = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, "public/js/data.js"), "utf8"), ctx);
+vm.runInNewContext(fs.readFileSync(path.join(root, "public/js/templates.js"), "utf8"), ctx);
 const DATA = ctx.window.CHARACTER_DATA;
+const TEMPLATES = ctx.window.CHARACTER_TEMPLATES;
 
 /* ---------- 共通ルール ---------- */
 const STYLE =
@@ -130,7 +132,27 @@ if (process.argv.includes("--check")) {
     !["webp", "png", "jpg"].some((ext) => fs.existsSync(path.join(root, "public/images", c.id, `${o.id}.${ext}`))));
   missing.forEach(({ c, o }) => console.log(`public/images/${c.id}/${o.id}.webp  (${c.label}：${o.label})`));
   console.log(`\n${jobs.length - missing.length} / ${jobs.length} 枚 配置済み`);
-  process.exit(0);
+
+  // テンプレートの値が data.js の選択肢と合っているか
+  const catMap = {};
+  DATA.categories.forEach((c) => {
+    const opts = c.optionsFrom ? DATA.categories.find((x) => x.id === c.optionsFrom).options : c.options;
+    catMap[c.id] = { c, ids: new Set(opts.map((o) => o.id)) };
+  });
+  let bad = 0;
+  TEMPLATES.templates.forEach((t) => {
+    Object.entries(t.values).forEach(([cid, v]) => {
+      const m = catMap[cid];
+      if (!m) { bad++; return console.log(`テンプレート ${t.id}: 不明な項目 ${cid}`); }
+      (Array.isArray(v) ? v : [v]).forEach((id) => {
+        if (!m.ids.has(id)) { bad++; console.log(`テンプレート ${t.id}: ${cid} に選択肢 ${id} はありません`); }
+      });
+      if (Array.isArray(v) !== !!m.c.multi) { bad++; console.log(`テンプレート ${t.id}: ${cid} は${m.c.multi ? "配列" : "単一の値"}で指定してください`); }
+    });
+  });
+  console.log(bad ? `テンプレートに ${bad} 件の問題があります` : `テンプレート ${TEMPLATES.templates.length} 件：問題なし`);
+  process.exitCode = bad ? 1 : 0;
+  return;
 }
 
 /* ---------- 指示書の生成 ---------- */
