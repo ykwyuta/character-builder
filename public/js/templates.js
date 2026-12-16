@@ -12,6 +12,7 @@ window.CHARACTER_TEMPLATES = {
     { id: "work", label: "仕事" },
     { id: "japanese", label: "和風" },
     { id: "historical", label: "歴史・民族衣装" },
+    { id: "water", label: "水辺・マリンスポーツ" },
     { id: "fantasy", label: "ファンタジー" },
     { id: "family", label: "子ども・シニア" }
   ],
@@ -273,6 +274,29 @@ window.CHARACTER_TEMPLATES = {
       values: {
         age: "twenties", costume: "taovala", pose: "standing", framing: "full", artStyle: "illust", background:
         "simple", gender: "androgynous"
+      }
+    },
+
+    /* ───── 水辺・マリンスポーツ ───── */
+    {
+      id: "beach-day", section: "water", label: "海辺の休日", desc: "タンキニで過ごす海辺の一日",
+      values: {
+        age: "twenties", swimwear: "tankini", shoes: "sandals", mainColor: "blue",
+        pose: "standing", framing: "full", artStyle: "illust", background: "nature"
+      }
+    },
+    {
+      id: "pool-racer", section: "water", label: "競泳選手", desc: "ニースキンを着たスイマー",
+      values: {
+        age: "twenties", body: "athletic", swimwear: "kneeskin", shoes: "barefoot",
+        pose: "standing", framing: "full", artStyle: "anime", background: "simple"
+      }
+    },
+    {
+      id: "surfer", section: "water", label: "海のサーファー", desc: "ラッシュガードとショーツのセット",
+      values: {
+        age: "twenties", body: "athletic", swimwear: "rashguard", shoes: "barefoot",
+        pose: "contrapposto", framing: "full", artStyle: "illust", background: "nature"
       }
     },
 

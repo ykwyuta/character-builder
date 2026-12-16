@@ -242,7 +242,7 @@ window.CHARACTER_DATA = {
     /* ───────── 服装 ───────── */
     {
       id: "costume", group: "outfit", label: "時代衣装・民族衣装（一式）", type: "image", shot: "historicalOutfit", random: false,
-      hint: "衣装一式とトップス・ボトムス・アウターは切り替えて使います。靴や小物は別に選べます。",
+      hint: "時代衣装は、トップス・ボトムス・アウターや水着と切り替えて使います。靴や小物は別に選べます。",
       sections: {
         heian: "日本・平安時代",
         china: "中国・唐〜宋",
@@ -265,6 +265,34 @@ window.CHARACTER_DATA = {
         { id: "ahuula", label: "ʻAhu ʻula（羽根のケープ）", img: "a Native Hawaiian aliʻi ceremonial ensemble with a curved ʻahu ʻula feather cloak, natural red and yellow geometric featherwork and a plain barkcloth wrap", section: "pacific", desc: "ハワイの首長の装い" },
         { id: "pau", label: "Pāʻū（カパの巻きスカート）", img: "a Native Hawaiian pāʻū wrapped skirt in ochre kapa barkcloth, with hand-stamped geometric bands and a simple opaque neutral display top", section: "pacific", desc: "ハワイの樹皮布を使った装い" },
         { id: "taovala", label: "Taʻovala（腰に巻く敷物）", img: "a Tongan formal ensemble with a rectangular woven pandanus taʻovala waist mat tied with a cord over a long plain tupenu wrap and a collared shirt", section: "pacific", desc: "トンガの正装に用いる腰巻き" }
+      ]
+    },
+    {
+      id: "swimwear", group: "outfit", label: "水着", type: "image", shot: "flatLay", random: false,
+      hint: "水着は、トップス・ボトムス・アウターや時代衣装と切り替えて使います。",
+      sections: {
+        beach: "ビーチ・プール",
+        sport: "競泳",
+        surf: "海・サーフィン",
+        coverage: "フルカバー・ウェットスーツ"
+      },
+      options: [
+        { id: "onepiece", label: "ワンピース水着", section: "beach", desc: "定番の一体型", img: "a classic one-piece swimsuit with a scoop neckline and broad shoulder straps" },
+        { id: "highneck", label: "ハイネックワンピース", section: "beach", desc: "首元まで覆うワンピース", img: "a sleeveless high-neck one-piece swimsuit with a high rounded neckline and regular leg openings" },
+        { id: "bikini", label: "ビキニ", section: "beach", desc: "上下に分かれた定番の水着", img: "a two-piece bikini with a structured triangle top and regular-rise bottoms" },
+        { id: "highwaist", label: "ハイウエストビキニ", section: "beach", desc: "おへそ付近まで覆うボトム", img: "a two-piece bikini with a supportive straight-edged top and conspicuously high-waisted bottoms" },
+        { id: "tankini", label: "タンキニ", section: "beach", desc: "タンクトップ型の上下別水着", img: "a tankini set with a hip-length sleeveless swim tank and separate swim bottoms" },
+        { id: "swimdress", label: "スイムドレス", section: "beach", desc: "スカート付きの水着", img: "a one-piece swim dress with a short flared skirt over built-in swim briefs" },
+        { id: "racerback", label: "競泳用ワンピース", section: "sport", desc: "動きやすいレーサーバック", img: "a streamlined racing one-piece swimsuit with wide straps and a visible racerback cut" },
+        { id: "kneeskin", label: "競泳用ニースキン", section: "sport", desc: "肩から膝上までの一体型", img: "a sleeveless competitive kneeskin swimsuit extending to just above the knees with fitted legs" },
+        { id: "swimbriefs", label: "競泳ブリーフ", section: "sport", desc: "股下の短い競泳パンツ", img: "a pair of low-drag competition swim briefs with high-cut sides and a drawstring waist" },
+        { id: "jammer", label: "ジャマー", section: "sport", desc: "膝上まで密着する競泳パンツ", img: "a pair of fitted racing swim jammers from the waist to just above the knee" },
+        { id: "trunks", label: "スイムトランクス", section: "surf", desc: "ゴムウエストの短め水着", img: "a pair of loose mid-thigh swim trunks with a gathered elastic waistband and an exterior drawstring" },
+        { id: "boardshorts", label: "ボードショーツ", section: "surf", desc: "サーフィン向けの膝丈", img: "a pair of knee-length boardshorts with a flat lace-up waistband and a small flap cargo pocket" },
+        { id: "rashguard", label: "ラッシュガードセット", section: "surf", desc: "長袖トップスとスイムショーツ", img: "a long-sleeved rash guard with separate mid-thigh swim shorts" },
+        { id: "fullcoverage", label: "フード付きフルカバー水着", section: "coverage", desc: "頭・腕・脚まで覆う3点セット", img: "a full-coverage swim set with a separate fitted swim hood, a long-sleeved tunic and ankle-length swim leggings" },
+        { id: "shorty", label: "ショーティー・ウェットスーツ", section: "coverage", desc: "半袖・膝上のネオプレンスーツ", img: "a shorty neoprene wetsuit with short sleeves, mid-thigh legs and a front zipper" },
+        { id: "wetsuit", label: "フルウェットスーツ", section: "coverage", desc: "長袖・足首丈のネオプレンスーツ", img: "a full-length neoprene wetsuit with long sleeves, ankle-length legs, a zip front and reinforced knee panels" }
       ]
     },
     {
@@ -324,26 +352,53 @@ window.CHARACTER_DATA = {
       ]
     },
     {
-      id: "bra", group: "outfit", label: "下着（ブラジャー）", type: "image", shot: "undergarment", random: false,
+      id: "bra", group: "outfit", label: "下着（ブラジャー・カップ付きインナー）", type: "image", shot: "flatLay", random: false,
       hint: "上に着る服とは別に指定できます。",
+      sections: {
+        daily: "デイリー",
+        sport: "スポーツ",
+        design: "カップ・ストラップの形",
+        inner: "カップ付きインナー"
+      },
       options: [
         { id: "none", label: "なし", none: true },
-        { id: "standard", label: "ブラジャー（スタンダード）", img: "a standard opaque full-cup bra with two softly molded cups, a narrow center bridge and two adjustable shoulder straps" },
-        { id: "wireless", label: "ノンワイヤーブラ", img: "a soft wireless bra with two triangular fabric cups, a V neckline, broad soft elastic underband and shoulder straps" },
-        { id: "sports", label: "スポーツブラ", img: "a high-neck sports bra with a broad seamless front panel, wide supportive straps and a visible racerback band" },
-        { id: "strapless", label: "ストラップレスブラ", img: "an opaque strapless bra with two structured cups, a wide support band and absolutely no straps" }
+        { id: "standard", label: "ブラジャー（スタンダード）", section: "daily", desc: "カップに丸みのある定番型", img: "a standard opaque full-cup bra with two softly molded cups, a narrow center bridge and two adjustable shoulder straps" },
+        { id: "wireless", label: "ノンワイヤーブラ", section: "daily", desc: "ワイヤーのないやわらかいタイプ", img: "a soft wireless bra with two triangular fabric cups, a V neckline, broad soft elastic underband and shoulder straps" },
+        { id: "frontclose", label: "フロントホックブラ", section: "daily", desc: "胸の中央で留めるタイプ", img: "a bra with a clearly visible clasp at the center front" },
+        { id: "seamless", label: "シームレスブラ", section: "daily", desc: "縫い目を抑えた一体型", img: "a smooth seamless bra with bonded edges and broad integrated straps" },
+        { id: "sports", label: "スポーツブラ", section: "sport", desc: "運動時に使う幅広ストラップ", img: "a high-neck sports bra with a broad seamless front panel, wide supportive straps and a visible racerback band" },
+        { id: "strapless", label: "ストラップレスブラ", section: "design", desc: "肩ひものないカップ付きタイプ", img: "an opaque strapless bra with two structured cups, a wide support band and absolutely no straps" },
+        { id: "demi", label: "ハーフカップブラ", section: "design", desc: "浅めのカップで上辺がゆるくカーブ", img: "a demi-cup bra with shallow rounded cups and close-set adjustable straps" },
+        { id: "balconette", label: "バルコネットブラ", section: "design", desc: "横に広いネックラインと外側寄りの肩ひも", img: "a balconette bra with a nearly straight neckline, lift seams and widely spaced straps" },
+        { id: "plunge", label: "プランジブラ", section: "design", desc: "中心が深いV字", img: "a plunge bra with a deeply dipping V neckline and a very low center bridge" },
+        { id: "longline", label: "ロングラインブラ", section: "design", desc: "アンダーバンドがウエスト側まで長い", img: "a longline bra with molded cups and a broad structured band extending well below the bust" },
+        { id: "bandeau", label: "バンドゥブラ", section: "design", desc: "肩ひものないチューブ型", img: "a strap-free bandeau bra with a straight tube-shaped fabric panel and no separate cups" },
+        { id: "bracami", label: "カップ付きキャミソール", section: "inner", desc: "ブラカップを内蔵したキャミソール", img: "a hip-length camisole with narrow straps and a built-in shelf bra" }
       ]
     },
     {
-      id: "underwear", group: "outfit", label: "下着（ショーツ・パンツ）", type: "image", shot: "undergarment", random: false,
+      id: "underwear", group: "outfit", label: "下着（ショーツ・パンツ）", type: "image", shot: "flatLay", random: false,
       hint: "上に着る服とは別に指定できます。",
+      sections: {
+        shorts: "ショーツ",
+        briefs: "ブリーフ・ボクサー・トランクス",
+        inner: "重ね着・防寒インナー"
+      },
       options: [
         { id: "none", label: "なし", none: true },
-        { id: "shorts", label: "ショーツ（レギュラー）", img: "regular-rise hipster shorts-style panties with a low-rise soft waistband, broad sides and short horizontal leg openings" },
-        { id: "highrise", label: "ハイウエストショーツ", img: "high-waisted shorts-style panties with a conspicuously tall waist panel and moderately shaped leg openings" },
-        { id: "briefs", label: "ブリーフ", img: "classic men's-style briefs with sharply angled leg openings, narrow hips and a subtle overlapping front fly seam" },
-        { id: "boxerbriefs", label: "ボクサーパンツ", img: "fitted stretch boxer briefs with a broad elastic waistband, close-cut short legs and a centered seam" },
-        { id: "trunks", label: "トランクス", img: "loose woven boxer shorts with a gathered waistband and distinctly wide, loose mid-thigh legs" }
+        { id: "shorts", label: "ショーツ（レギュラー）", section: "shorts", desc: "標準的な股上と幅のある脇", img: "regular-rise hipster shorts-style panties with a low-rise soft waistband, broad sides and short horizontal leg openings" },
+        { id: "highrise", label: "ハイウエストショーツ", section: "shorts", desc: "ウエスト高めのショーツ", img: "high-waisted shorts-style panties with a conspicuously tall waist panel and moderately shaped leg openings" },
+        { id: "bikini", label: "ビキニショーツ", section: "shorts", desc: "浅めのウエストと高めの脚ぐり", img: "a pair of low-rise bikini briefs with narrow side panels and a high-cut leg" },
+        { id: "boyshorts", label: "ボーイレッグショーツ", section: "shorts", desc: "脚ぐりが水平に近い短丈", img: "a pair of fitted boyshorts with short nearly horizontal leg openings and a smooth front" },
+        { id: "seamless", label: "シームレスショーツ", section: "shorts", desc: "縫い目や段差の目立ちにくいタイプ", img: "a pair of seamless mid-rise briefs with bonded, laser-cut edges and no raised waistband" },
+        { id: "thong", label: "Tバック", section: "shorts", desc: "背面が細いT字型", img: "a thong with a narrow rear panel, shown from the back in the garment sample" },
+        { id: "briefs", label: "ブリーフ", section: "briefs", desc: "前開きのある定番のブリーフ", img: "classic men's-style briefs with sharply angled leg openings, narrow hips and a subtle overlapping front fly seam" },
+        { id: "boxerbriefs", label: "ボクサーパンツ", section: "briefs", desc: "太ももに沿う短丈のボクサー", img: "fitted stretch boxer briefs with a broad elastic waistband, close-cut short legs and a centered seam" },
+        { id: "trunks", label: "トランクス", section: "briefs", desc: "締め付けの少ないゆったりした形", img: "loose woven boxer shorts with a gathered waistband and distinctly wide, loose mid-thigh legs" },
+        { id: "longboxer", label: "ロングボクサーパンツ", section: "briefs", desc: "太もも中ほどまでのフィット型", img: "a pair of close-fitting long-leg boxer briefs reaching mid-thigh" },
+        { id: "lowbriefs", label: "ローライズブリーフ", section: "briefs", desc: "腰骨の下に収まる浅ばき", img: "a pair of low-rise flyless briefs with a low waistband and high sides" },
+        { id: "longjohns", label: "ロングタイツ（防寒インナー）", section: "inner", desc: "足首まで覆う防寒用の下ばき", img: "a pair of ribbed thermal long johns reaching the ankles with knitted ankle cuffs" },
+        { id: "pettipants", label: "ペチパンツ", section: "inner", desc: "スカートの下に重ねるゆったりした短丈", img: "a pair of lightweight loose pettipants with softly flared legs and an elastic waistband" }
       ]
     },
     {

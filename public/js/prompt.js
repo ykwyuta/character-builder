@@ -117,6 +117,24 @@
       white: "white", silver: "silver", red: "bright red", orange: "orange", pink: "pink", purple: "purple",
       blue: "blue", lightblue: "light blue", green: "green"
     },
+    swimwear: {
+      onepiece: "a classic one-piece swimsuit with a scoop neckline and broad shoulder straps",
+      highneck: "a sleeveless high-neck one-piece swimsuit with a high rounded neckline and regular leg openings",
+      bikini: "a two-piece bikini with a structured triangle top and regular-rise bottoms",
+      highwaist: "a two-piece bikini with a supportive straight-edged top and conspicuously high-waisted bottoms",
+      tankini: "a tankini set with a hip-length sleeveless swim tank and separate swim bottoms",
+      swimdress: "a one-piece swim dress with a short flared skirt over built-in swim briefs",
+      racerback: "a streamlined racing one-piece swimsuit with wide straps and a visible racerback cut",
+      kneeskin: "a sleeveless competitive kneeskin swimsuit extending to just above the knees with fitted legs",
+      swimbriefs: "a pair of low-drag competition swim briefs with high-cut sides and a drawstring waist",
+      jammer: "a pair of fitted racing swim jammers from the waist to just above the knee",
+      trunks: "a pair of loose mid-thigh swim trunks with a gathered elastic waistband and an exterior drawstring",
+      boardshorts: "a pair of knee-length boardshorts with a flat lace-up waistband and a small flap cargo pocket",
+      rashguard: "a long-sleeved rash guard with separate mid-thigh swim shorts",
+      fullcoverage: "a full-coverage swim set with a separate fitted swim hood, a long-sleeved tunic and ankle-length swim leggings",
+      shorty: "a shorty neoprene wetsuit with short sleeves, mid-thigh legs and a front zipper",
+      wetsuit: "a full-length neoprene wetsuit with long sleeves, ankle-length legs, a zip front and reinforced knee panels"
+    },
     costume: {
       junihitoe: "a late-Heian Japanese jūnihitoe court ensemble with many softly colored layered collars, long sleeves and a trailing white mo skirt",
       sokutai: "a late-Heian Japanese civil court sokutai with a dark round-neck outer robe, white wide trousers, black court cap and long trailing under-robe",
@@ -137,7 +155,15 @@
       standard: "a standard bra with two molded cups and adjustable straps",
       wireless: "a soft wireless bra",
       sports: "a racerback sports bra",
-      strapless: "a strapless bra"
+      strapless: "a strapless bra",
+      demi: "a demi-cup bra with shallow rounded cups and close-set adjustable straps",
+      balconette: "a balconette bra with a nearly straight neckline, lift seams and widely spaced straps",
+      plunge: "a plunge bra with a deeply dipping V neckline and a very low center bridge",
+      frontclose: "a bra with a clearly visible clasp at the center front",
+      seamless: "a smooth seamless bra with bonded edges and broad integrated straps",
+      longline: "a longline bra with molded cups and a broad structured band extending well below the bust",
+      bandeau: "a strap-free bandeau bra with a straight tube-shaped fabric panel and no separate cups",
+      bracami: "a hip-length camisole with narrow straps and a built-in shelf bra"
     },
     underwear: {
       none: "",
@@ -145,7 +171,15 @@
       highrise: "high-waisted briefs",
       briefs: "a pair of classic briefs",
       boxerbriefs: "a pair of fitted boxer briefs",
-      trunks: "a pair of loose boxer shorts"
+      trunks: "a pair of loose boxer shorts",
+      bikini: "a pair of low-rise bikini briefs with narrow side panels and a high-cut leg",
+      boyshorts: "a pair of fitted boyshorts with short nearly horizontal leg openings and a smooth front",
+      seamless: "a pair of seamless mid-rise briefs with bonded, laser-cut edges and no raised waistband",
+      thong: "a thong with a narrow rear panel",
+      longboxer: "a pair of close-fitting long-leg boxer briefs reaching mid-thigh",
+      lowbriefs: "a pair of low-rise flyless briefs with a low waistband and high sides",
+      longjohns: "a pair of ribbed thermal long johns reaching the ankles with knitted ankle cuffs",
+      pettipants: "a pair of lightweight loose pettipants with softly flared legs and an elastic waistband"
     },
     tops: {
       tshirt: "a plain crew-neck T-shirt", shirt: "a collared button-up shirt", blouse: "a soft blouse with a small frilled collar",
@@ -311,8 +345,8 @@
     var outer = ph("outer", one("outer"));
     var upper = outer && tops ? outer + " over " + tops : outer || tops;
     var bottoms = ph("bottoms", one("bottoms"));
-    var costume = ph("costume", one("costume"));
-    if (costume) out.push(S + " " + P.be + " wearing " + costume + ".");
+    var outfit = ph("swimwear", one("swimwear")) || ph("costume", one("costume"));
+    if (outfit) out.push(S + " " + P.be + " wearing " + outfit + ".");
     else if (upper) out.push(S + " " + P.be + " wearing " + upper + (bottoms ? ", paired with " + bottoms : "") + ".");
     else if (bottoms) out.push(S + " " + P.be + " wearing " + bottoms + ".");
     var undergarments = list([ph("bra", one("bra")), ph("underwear", one("underwear"))]);

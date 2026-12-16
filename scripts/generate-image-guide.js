@@ -121,10 +121,10 @@ const SHOTS = {
     framing: "Full-length catalog view, slightly three-quarter front, with room around the widest sleeves, headwear and hem.",
     subject: (o) => `${cap(MANNEQUIN)} wearing ${o.img}. Use historically informed fabric, colors and construction. Show the garments without props or weapons.`
   },
-  undergarment: {
+  flatLay: {
     ja: "平置き・真上（衣類のみ）",
-    framing: "Straight overhead flat lay on the background, with the garment alone and its entire outline visible.",
-    subject: (o) => `Show ${o.img}. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment, without a person, mannequin or hanger.`
+    framing: "Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.",
+    subject: (o) => `Show ${o.img}. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.`
   },
   swatch: {
     ja: "布地のアップ（柄見本）",
@@ -205,7 +205,7 @@ md.push(`# サンプル画像 作成指示書
 
 1. **アニメ寄りの絵柄で統一する**：自然な頭身とシンプルで均一な線を使い、影は淡い一段階にとどめます。特定の作家風・極端なデフォルメ・凝った塗りは避けます。
 2. **基準モデルを固定する**：年齢層と種族の見本を除き、人物が写る画像には同じ「基準モデル」（中性的な20歳前後・明るいベージュの肌・焦げ茶の目・落ち着いた無表情）を使います。髪が写る画像の髪色は茶色（#6B4A35）に固定します。
-3. **服装の見本はマネキンか平置きにする**：顔も髪もないライトグレーのマネキンを使います。下着は衣類だけを平置きで描きます。通常の服は白〜グレー系にし、素材固有の色と時代衣装・民族衣装の特徴を示す色は使えます。
+3. **服装の見本はマネキンか平置きにする**：顔も髪もないライトグレーのマネキンを使います。下着と水着は衣類だけを平置きで描きます。通常の服は白〜グレー系にし、素材固有の色と時代衣装・民族衣装の特徴を示す色は使えます。
 4. **見せたい部分を主役にする**：構図テンプレート（下表）に従い、比べたい部分がはっきり見える距離・角度で描きます。
 5. **背景・文字は入れない**：背景は無地のライトグレー（#F2F3F5）。文字・ロゴ・透かし・枠は入れません。
 6. **1つの選択肢につき完成画像を1枚**：下の「プロンプト一覧」の各ブロックが、そのまま1枚分の完成画像の指示です。
