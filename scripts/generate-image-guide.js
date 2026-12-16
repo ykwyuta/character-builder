@@ -21,8 +21,10 @@ const PROMPT = ctx.window.CHARACTER_PROMPT;
 /* ---------- 共通ルール ---------- */
 const STYLE =
   "Clean, neutral character reference illustration for a selection catalog. " +
-  "Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone), " +
-  "balanced proportions halfway between anime and realistic, no exaggerated or distinctive artistic style. " +
+  "Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). " +
+  "Use clean 2D anime character design with natural proportions and simplified facial features. " +
+  "For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. " +
+  "Avoid realistic portrait rendering, heavy detail and extreme exaggeration. " +
   "Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. " +
   "Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.";
 
@@ -176,11 +178,17 @@ md.push(`# サンプル画像 作成指示書
 - 作成枚数：**${jobs.length} 枚**（${imageCats.length} カテゴリ）
 - 色見本で選ぶ項目（髪の色・目の色・肌の色・服の色）と、「なし」の選択肢には画像は不要です。
 
+## 人からの作画指示
+
+> 写実的すぎる。女性ならもっとアニメよりの可愛い感じにして。
+
+人物はアニメ寄りに描き、女性の見本は丸みのある輪郭と表情が伝わりやすい目元で、可愛らしく仕上げます。
+
 ## 1. 目的と方針
 
 サンプル画像は「どれを選ぶと何が変わるか」を見比べるための見本です。**比べたい部分以外はすべての画像で同じ**になるように作ります。
 
-1. **くせのない絵柄で統一する**：アニメと写実の中間くらいの、シンプルで均一な線と淡い影だけのイラスト。特定の作家風・極端なデフォルメ・凝った塗りは避けます。
+1. **アニメ寄りの絵柄で統一する**：自然な頭身とシンプルで均一な線を使い、影は淡い一段階にとどめます。特定の作家風・極端なデフォルメ・凝った塗りは避けます。
 2. **基準モデルを固定する**：人物が写る画像は、すべて同じ「基準モデル」（中性的な20歳前後・明るいベージュの肌・焦げ茶の目・落ち着いた無表情）を使います。髪が写る画像の髪色は茶色（#6B4A35）に固定します。
 3. **服は顔のないグレーのマネキンに着せる**：服装の画像では人物の個性が入らないよう、顔も髪もないライトグレーのマネキンを使います。服の色は白〜グレー系の無彩色にし、色はサイト上で別に選ぶ前提とします（デニムなど素材そのものが色を表すものは除く）。
 4. **見せたい部分を主役にする**：構図テンプレート（下表）に従い、比べたい部分がはっきり見える距離・角度で描きます。
@@ -199,6 +207,12 @@ md.push(`# サンプル画像 作成指示書
 サイトは \`.webp\` → \`.png\` → \`.jpg\` の順に探し、見つからなければ「画像準備中」を表示します。表示サイズは最大でも 300px 程度なので、512 × 512 px に縮小して WebP にすると、スマホでも軽く表示できます。
 
 配置状況は \`npm run check-images\` で確認できます（まだ置いていない画像のファイル名が一覧表示されます）。
+
+### 差分シートからまとめて作る場合
+
+- 同じ構図・基準モデルの差分は、1回の生成で2×2や3×3の正方形グリッドに並べられます。マスの順番をプロンプトに書き、見本が境界をまたがないように配置します。
+- 表情差分は、無表情の基準画像を参照し、各マスに眉・まぶた・目・頬・口元がつながった顔全体を描きます。
+- 色付きの仕切りを除いて1マスずつ切り出し、選択肢ごとのパスに512 × 512 pxのWebPで保存します。原寸と約100pxの両方で、マスの順番、特徴の違い、仕切りの残り、顔や髪の位置を確認します。
 
 ## 3. 共通の指定（すべてのプロンプトに含めています）
 
