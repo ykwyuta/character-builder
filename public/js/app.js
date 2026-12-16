@@ -289,7 +289,18 @@
     if (!c.multi) {
       list.appendChild(optionCard(c, null, sel.length === 0));
     }
+    var lastSection = null;
     c.options.forEach(function (o) {
+      // sections がある項目は見出しで区切る（例：地毛の色／染髪・アニメ調の色）
+      if (c.sections && o.section !== lastSection) {
+        lastSection = o.section;
+        if (list.children.length) pickerBody.appendChild(list);
+        var h = document.createElement("h3");
+        h.className = "options-section";
+        h.textContent = c.sections[o.section];
+        pickerBody.appendChild(h);
+        list = list.cloneNode(false);
+      }
       list.appendChild(optionCard(c, o, sel.indexOf(o.id) !== -1));
     });
     pickerBody.appendChild(list);
@@ -451,7 +462,9 @@
     var allFilled = cats.every(function (c) { return state[c.id] != null; });
     cats.forEach(function (c) {
       if (!allFilled && state[c.id] != null) return;
-      var o = pick(c.options);
+      // 地毛・現実的な色がある項目は、おまかせではそちらから選ぶ
+      var pool = c.sections ? c.options.filter(function (o) { return o.section === "natural"; }) : c.options;
+      var o = pick(pool);
       state[c.id] = c.multi ? [o.id] : o.id;
     });
     // 上下一体のトップスとボトムスの整合をとる

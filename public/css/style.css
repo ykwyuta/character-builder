@@ -158,6 +158,8 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 .picker-foot .btn-primary { min-width: 120px; }
 
 .options { display: grid; gap: 10px; }
+.options-section { margin: 14px 2px 8px; font-size: 13px; font-weight: 700; color: var(--muted); }
+.options-section:first-child { margin-top: 8px; }
 .options-image { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .options-color { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .options-text { grid-template-columns: repeat(2, minmax(0, 1fr)); }
