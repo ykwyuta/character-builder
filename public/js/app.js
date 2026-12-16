@@ -538,15 +538,7 @@
   }
 
   function buildEnglish() {
-    var parts = [];
-    var ordered = cats.filter(function (c) { return c.prefix; }).concat(cats.filter(function (c) { return !c.prefix; }));
-    ordered.forEach(function (c) {
-      selectedOptions(c).forEach(function (o) {
-        if (!o.en) return;
-        parts.push(c.enTemplate ? c.enTemplate.replace("{en}", o.en) : o.en);
-      });
-    });
-    return parts.length ? parts.join(", ") : "";
+    return window.CHARACTER_PROMPT.build(state);
   }
 
   /* ---------- 操作ボタン ---------- */
