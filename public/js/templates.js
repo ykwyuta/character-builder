@@ -11,6 +11,7 @@ window.CHARACTER_TEMPLATES = {
     { id: "daily", label: "日常・街" },
     { id: "work", label: "仕事" },
     { id: "japanese", label: "和風" },
+    { id: "historical", label: "歴史・民族衣装" },
     { id: "fantasy", label: "ファンタジー" },
     { id: "family", label: "子ども・シニア" }
   ],
@@ -216,6 +217,65 @@ window.CHARACTER_TEMPLATES = {
       }
     },
 
+
+    /* ───── 歴史・民族衣装 ───── */
+    {
+      id: "heian-lady", section: "historical", label: "平安の女房", desc: "十二単に垂髪を合わせた宮廷の装い",
+      values: {
+        age: "twenties", costume: "junihitoe", pose: "standing", framing: "full", artStyle: "illust", background:
+        "simple", gender: "female", hairstyle: "verylong", hairColor: "black"
+      }
+    },
+    {
+      id: "heian-official", section: "historical", label: "平安の文官", desc: "束帯を着た宮廷の文官",
+      values: {
+        age: "thirties", costume: "sokutai", pose: "standing", framing: "full", artStyle: "illust", background:
+        "simple", gender: "male"
+      }
+    },
+    {
+      id: "samurai", section: "historical", label: "大鎧の武士", desc: "大袖のある大鎧を着た武士",
+      values: {
+        age: "twenties", costume: "oyoroi", pose: "standing", framing: "full", artStyle: "illust", background:
+        "simple", gender: "male", body: "athletic", expression: "cool"
+      }
+    },
+    {
+      id: "tang-court", section: "historical", label: "唐の宮廷の女性", desc: "高い腰位置の長いスカートと肩掛け",
+      values: {
+        age: "twenties", costume: "tang", pose: "standing", framing: "full", artStyle: "illust", background: "simple",
+        gender: "female", hairstyle: "bun"
+      }
+    },
+    {
+      id: "burgundian", section: "historical", label: "ブルゴーニュの宮廷人", desc: "長く垂れる袖のウプランド",
+      values: {
+        age: "twenties", costume: "houppelande", pose: "standing", framing: "full", artStyle: "illust", background:
+        "simple", gender: "androgynous", hairstyle: "medium"
+      }
+    },
+    {
+      id: "seljuk-court", section: "historical", label: "セルジューク朝の宮廷人", desc: "文様のある絹の長衣",
+      values: {
+        age: "twenties", costume: "seljuk", pose: "standing", framing: "full", artStyle: "illust", background:
+        "simple", gender: "androgynous", expression: "neutral"
+      }
+    },
+    {
+      id: "hawaiian-feather", section: "historical", label: "ハワイの首長の装い", desc: "ʻAhu ʻulaをまとった儀礼の装い",
+      values: {
+        age: "thirties", costume: "ahuula", pose: "standing", framing: "full", artStyle: "illust", background:
+        "simple", gender: "androgynous"
+      }
+    },
+    {
+      id: "tongan-formal", section: "historical", label: "トンガの正装", desc: "腰に編み敷物のTaʻovalaを巻いた装い",
+      values: {
+        age: "twenties", costume: "taovala", pose: "standing", framing: "full", artStyle: "illust", background:
+        "simple", gender: "androgynous"
+      }
+    },
+
     /* ───── ファンタジー ───── */
     {
       id: "witch", section: "fantasy", label: "見習い魔法使い", desc: "とんがり帽子とローブ、紫の髪",
@@ -263,6 +323,44 @@ window.CHARACTER_TEMPLATES = {
         mainColor: "black", subColor: "purple", pattern: "plain",
         headwear: "horns", eyewear: "eyepatch", accessory: ["choker", "gloves"],
         pose: "armscrossed", framing: "full", artStyle: "anime", background: "fantasy"
+      }
+    },
+
+    {
+      id: "wood-elf", section: "fantasy", label: "森のエルフ", desc: "長い耳と緑の外套を持つ森の住人",
+      values: {
+        species: "elf", age: "twenties", pose: "standing", framing: "full", artStyle: "anime", background: "nature",
+        gender: "female", hairstyle: "long", hairColor: "silver", eyeColor: "green", tops: "robe", outer: "cape",
+        mainColor: "green"
+      }
+    },
+    {
+      id: "dwarf-artisan", section: "fantasy", label: "ドワーフの職人", desc: "たくましい体格と編んだひげの職人",
+      values: {
+        species: "dwarf", age: "thirties", pose: "standing", framing: "full", artStyle: "anime", background:
+        "fantasy", gender: "male", height: "short", body: "sturdy", tops: "shirt", bottoms: "cargo", shoes: "boots",
+        mainColor: "brown"
+      }
+    },
+    {
+      id: "garden-fairy", section: "fantasy", label: "花園の妖精", desc: "透ける羽と花柄のワンピース",
+      values: {
+        species: "fairy", age: "twenties", pose: "jump", framing: "full", artStyle: "anime", background: "nature",
+        gender: "female", height: "short", tops: "onepiece", pattern: "floral", mainColor: "pink"
+      }
+    },
+    {
+      id: "orc-guard", section: "fantasy", label: "オークの門番", desc: "緑の肌と小さな牙、鎧姿の門番",
+      values: {
+        species: "orc", age: "twenties", pose: "standing", framing: "full", artStyle: "anime", background: "fantasy",
+        gender: "androgynous", body: "sturdy", tops: "armor", bottoms: "cargo", shoes: "boots", expression: "cool"
+      }
+    },
+    {
+      id: "dragon-traveler", section: "fantasy", label: "旅する竜人", desc: "角と尾を持つ、マント姿の旅人",
+      values: {
+        species: "dragonkin", age: "twenties", pose: "standing", framing: "full", artStyle: "anime", background:
+        "fantasy", gender: "androgynous", tops: "shirt", bottoms: "wide", outer: "cape", mainColor: "purple"
       }
     },
 

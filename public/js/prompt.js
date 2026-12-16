@@ -40,6 +40,21 @@
       middle: { female: "middle-aged woman in her mid-fifties", male: "middle-aged man in his mid-fifties", neutral: "middle-aged person in their mid-fifties" },
       elder: { female: "elderly woman in her seventies", male: "elderly man in his seventies", neutral: "elderly person in their seventies" }
     },
+    species: {
+      human: "human",
+      elf: "elf",
+      dwarf: "dwarf",
+      fairy: "fairy",
+      orc: "orc",
+      dragonkin: "dragonfolk character"
+    },
+    speciesTraits: {
+      elf: "long pointed ears",
+      dwarf: "a compact build and a thick braided beard",
+      fairy: "translucent veined wings",
+      orc: "a broad jaw and a pair of small lower tusks",
+      dragonkin: "subtle scales, swept-back horns and a reptilian tail"
+    },
     height: { short: "short", average: "of average height", tall: "tall", verytall: "very tall" },
     body: {
       slim: "a slim, slender build", standard: "an average build", athletic: "an athletic, muscular build",
@@ -101,6 +116,36 @@
       ginger: "natural ginger", blonde: "blonde", platinum: "platinum blonde", gray: "graying, salt-and-pepper",
       white: "white", silver: "silver", red: "bright red", orange: "orange", pink: "pink", purple: "purple",
       blue: "blue", lightblue: "light blue", green: "green"
+    },
+    costume: {
+      junihitoe: "a late-Heian Japanese jūnihitoe court ensemble with many softly colored layered collars, long sleeves and a trailing white mo skirt",
+      sokutai: "a late-Heian Japanese civil court sokutai with a dark round-neck outer robe, white wide trousers, black court cap and long trailing under-robe",
+      tang: "a Tang-dynasty Chinese court ensemble with a short jacket, a high-waisted long skirt and a silk stole draped over both arms",
+      song: "a Southern Song Chinese ensemble with a long straight open-front beizi jacket, narrow sleeves and a wrapped skirt",
+      cotehardie: "a late-medieval western European côte-hardie, a fitted full-length gown with close sleeves and a row of small front buttons",
+      houppelande: "an early-15th-century Burgundian houppelande with a high collar, a belted full skirt and long, wide hanging sleeves",
+      seljuk: "a medieval Iranian court ensemble inspired by Seljuq art, with a crossed-front patterned silk caftan belted at the waist, fitted trousers and soft boots",
+      mamluk: "a Mamluk-inspired ceremonial robe with a floor-length open silk layer, repeated ogival floral medallions and a plain ankle-length under-robe",
+      oyoroi: "a Japanese samurai ō-yoroi with a box-shaped lacquered lamellar cuirass, broad rectangular shoulder guards, a four-sided divided skirt and a kabuto helmet",
+      domaru: "a Japanese samurai dō-maru with a close-fitting wraparound lamellar cuirass fastened at the right side, a many-panel skirt and a simple kabuto helmet",
+      ahuula: "a Native Hawaiian aliʻi ceremonial ensemble with a curved ʻahu ʻula feather cloak, natural red and yellow geometric featherwork and a plain barkcloth wrap",
+      pau: "a Native Hawaiian pāʻū wrapped skirt in ochre kapa barkcloth, with hand-stamped geometric bands and a simple opaque neutral display top",
+      taovala: "a Tongan formal ensemble with a rectangular woven pandanus taʻovala waist mat tied with a cord over a long plain tupenu wrap and a collared shirt"
+    },
+    bra: {
+      none: "",
+      standard: "a standard bra with two molded cups and adjustable straps",
+      wireless: "a soft wireless bra",
+      sports: "a racerback sports bra",
+      strapless: "a strapless bra"
+    },
+    underwear: {
+      none: "",
+      shorts: "regular-rise shorts-style panties",
+      highrise: "high-waisted briefs",
+      briefs: "a pair of classic briefs",
+      boxerbriefs: "a pair of fitted boxer briefs",
+      trunks: "a pair of loose boxer shorts"
     },
     tops: {
       tshirt: "a plain crew-neck T-shirt", shirt: "a collared button-up shirt", blouse: "a soft blouse with a small frilled collar",
@@ -214,19 +259,25 @@
     } else {
       noun = g === "female" ? "woman" : g === "male" ? "man" : g === "androgynous" ? "androgynous-looking person" : "character";
     }
-    var opening = (ph("artStyle", one("artStyle")) || "An illustration") + " of " + article(noun);
+    var species = ph("species", one("species"));
+    var subject = species ? article(species) + (ageKey || g ? " depicted as " + article(noun) : "") : article(noun);
+    var opening = (ph("artStyle", one("artStyle")) || "An illustration") + " of " + subject;
     var framing = ph("framing", one("framing"));
     out.push(opening + (framing ? ", " + framing : "") + ".");
     if (one("artStyle")) out.push(ph("artStyleNote", one("artStyle")));
 
     // 2. 体格・肌
-    var bodyBits = [ph("body", one("body")), ph("skin", one("skin"))];
+    var skin = ph("skin", one("skin")) || (one("species") === "orc" ? "muted green skin" : "");
+    var bodyBits = [ph("body", one("body")), skin];
     var height = ph("height", one("height"));
     if (height) {
       out.push(S + " " + P.be + " " + height + (list(bodyBits) ? ", with " + list(bodyBits) : "") + ".");
     } else if (list(bodyBits)) {
       out.push(S + " " + P.have + " " + list(bodyBits) + ".");
     }
+
+    var traits = ph("speciesTraits", one("species"));
+    if (traits) out.push(S + " " + P.have + " " + traits + ".");
 
     // 3. 顔
     var eyes = "";
@@ -260,8 +311,12 @@
     var outer = ph("outer", one("outer"));
     var upper = outer && tops ? outer + " over " + tops : outer || tops;
     var bottoms = ph("bottoms", one("bottoms"));
-    if (upper) out.push(S + " " + P.be + " wearing " + upper + (bottoms ? ", paired with " + bottoms : "") + ".");
+    var costume = ph("costume", one("costume"));
+    if (costume) out.push(S + " " + P.be + " wearing " + costume + ".");
+    else if (upper) out.push(S + " " + P.be + " wearing " + upper + (bottoms ? ", paired with " + bottoms : "") + ".");
     else if (bottoms) out.push(S + " " + P.be + " wearing " + bottoms + ".");
+    var undergarments = list([ph("bra", one("bra")), ph("underwear", one("underwear"))]);
+    if (undergarments) out.push(cap(P.poss) + " undergarments include " + undergarments + ".");
     // 足元は別の文にして、服の説明と混ざらないようにする
     var feet = [ph("legwear", one("legwear")), ph("shoes", one("shoes"))];
     if (one("shoes") === "barefoot") out.push(feet[0] ? S + " " + P.wear + " " + feet[0] + " but no shoes." : S + " " + P.be + " barefoot.");

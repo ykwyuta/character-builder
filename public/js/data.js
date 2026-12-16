@@ -30,6 +30,17 @@ window.CHARACTER_DATA = {
       ]
     },
     {
+      id: "species", group: "basic", label: "種族", type: "image", shot: "species", random: false,
+      options: [
+        { id: "human", label: "人間", img: "a human with rounded human ears and no supernatural features" },
+        { id: "elf", label: "エルフ", img: "a graceful adult elf with very long, unmistakable pointed ears, fully visible" },
+        { id: "dwarf", label: "ドワーフ", img: "a short, stocky adult fantasy dwarf with a broad build and a thick braided beard" },
+        { id: "fairy", label: "妖精", img: "a tiny adult fairy with two pairs of translucent veined wings and a delicate build" },
+        { id: "orc", label: "オーク", img: "a broad adult orc with muted green skin, a broad jaw and two modest upturned lower tusks" },
+        { id: "dragonkin", label: "竜人", img: "an adult humanoid dragonfolk character with subtle facial scales, swept-back horns and a visible reptilian tail" }
+      ]
+    },
+    {
       id: "age", group: "basic", label: "年齢層", type: "image", shot: "portrait",
       options: [
         { id: "child", label: "子ども（〜12歳）", img: "a child around 8 years old" },
@@ -230,6 +241,33 @@ window.CHARACTER_DATA = {
 
     /* ───────── 服装 ───────── */
     {
+      id: "costume", group: "outfit", label: "時代衣装・民族衣装（一式）", type: "image", shot: "historicalOutfit", random: false,
+      hint: "衣装一式とトップス・ボトムス・アウターは切り替えて使います。靴や小物は別に選べます。",
+      sections: {
+        heian: "日本・平安時代",
+        china: "中国・唐〜宋",
+        europe: "中世ヨーロッパ",
+        middleEast: "中世の中東",
+        samurai: "日本・武士の甲冑",
+        pacific: "太平洋の島々"
+      },
+      options: [
+        { id: "junihitoe", label: "十二単", img: "a late-Heian Japanese jūnihitoe court ensemble with many softly colored layered collars, long sleeves and a trailing white mo skirt", section: "heian", desc: "平安時代の女房装束" },
+        { id: "sokutai", label: "束帯", img: "a late-Heian Japanese civil court sokutai with a dark round-neck outer robe, white wide trousers, black court cap and long trailing under-robe", section: "heian", desc: "平安時代の文官の正装" },
+        { id: "tang", label: "唐の宮廷衣装", img: "a Tang-dynasty Chinese court ensemble with a short jacket, a high-waisted long skirt and a silk stole draped over both arms", section: "china", desc: "唐代の宮廷服" },
+        { id: "song", label: "南宋の褙子", img: "a Southern Song Chinese ensemble with a long straight open-front beizi jacket, narrow sleeves and a wrapped skirt", section: "china", desc: "南宋の上着と巻きスカート" },
+        { id: "cotehardie", label: "コタルディ", img: "a late-medieval western European côte-hardie, a fitted full-length gown with close sleeves and a row of small front buttons", section: "europe", desc: "中世後期の西欧の服" },
+        { id: "houppelande", label: "ウプランド", img: "an early-15th-century Burgundian houppelande with a high collar, a belted full skirt and long, wide hanging sleeves", section: "europe", desc: "中世後期のブルゴーニュ風の長衣" },
+        { id: "seljuk", label: "セルジューク朝風の宮廷衣装", img: "a medieval Iranian court ensemble inspired by Seljuq art, with a crossed-front patterned silk caftan belted at the waist, fitted trousers and soft boots", section: "middleEast", desc: "中世イランの宮廷衣装を参考にした見本" },
+        { id: "mamluk", label: "マムルーク朝風の儀礼服", img: "a Mamluk-inspired ceremonial robe with a floor-length open silk layer, repeated ogival floral medallions and a plain ankle-length under-robe", section: "middleEast", desc: "中世エジプト・シリアの宮廷織物を参考にした見本" },
+        { id: "oyoroi", label: "大鎧", img: "a Japanese samurai ō-yoroi with a box-shaped lacquered lamellar cuirass, broad rectangular shoulder guards, a four-sided divided skirt and a kabuto helmet", section: "samurai", desc: "大袖と四面の草摺を備えた騎馬武者の甲冑" },
+        { id: "domaru", label: "胴丸", img: "a Japanese samurai dō-maru with a close-fitting wraparound lamellar cuirass fastened at the right side, a many-panel skirt and a simple kabuto helmet", section: "samurai", desc: "胴に沿って巻き、右脇で留める甲冑" },
+        { id: "ahuula", label: "ʻAhu ʻula（羽根のケープ）", img: "a Native Hawaiian aliʻi ceremonial ensemble with a curved ʻahu ʻula feather cloak, natural red and yellow geometric featherwork and a plain barkcloth wrap", section: "pacific", desc: "ハワイの首長の装い" },
+        { id: "pau", label: "Pāʻū（カパの巻きスカート）", img: "a Native Hawaiian pāʻū wrapped skirt in ochre kapa barkcloth, with hand-stamped geometric bands and a simple opaque neutral display top", section: "pacific", desc: "ハワイの樹皮布を使った装い" },
+        { id: "taovala", label: "Taʻovala（腰に巻く敷物）", img: "a Tongan formal ensemble with a rectangular woven pandanus taʻovala waist mat tied with a cord over a long plain tupenu wrap and a collared shirt", section: "pacific", desc: "トンガの正装に用いる腰巻き" }
+      ]
+    },
+    {
       id: "tops", group: "outfit", label: "トップス", type: "image", shot: "mannequinUpper",
       hint: "ワンピースなど上下一体のものもここで選びます",
       options: [
@@ -283,6 +321,29 @@ window.CHARACTER_DATA = {
         { id: "labcoat", label: "白衣", img: "an open white lab coat" },
         { id: "haori", label: "羽織", img: "an open traditional Japanese haori jacket" },
         { id: "cape", label: "マント", img: "a long cape fastened at the neck, reaching the knees" }
+      ]
+    },
+    {
+      id: "bra", group: "outfit", label: "下着（ブラジャー）", type: "image", shot: "undergarment", random: false,
+      hint: "上に着る服とは別に指定できます。",
+      options: [
+        { id: "none", label: "なし", none: true },
+        { id: "standard", label: "ブラジャー（スタンダード）", img: "a standard opaque full-cup bra with two softly molded cups, a narrow center bridge and two adjustable shoulder straps" },
+        { id: "wireless", label: "ノンワイヤーブラ", img: "a soft wireless bra with two triangular fabric cups, a V neckline, broad soft elastic underband and shoulder straps" },
+        { id: "sports", label: "スポーツブラ", img: "a high-neck sports bra with a broad seamless front panel, wide supportive straps and a visible racerback band" },
+        { id: "strapless", label: "ストラップレスブラ", img: "an opaque strapless bra with two structured cups, a wide support band and absolutely no straps" }
+      ]
+    },
+    {
+      id: "underwear", group: "outfit", label: "下着（ショーツ・パンツ）", type: "image", shot: "undergarment", random: false,
+      hint: "上に着る服とは別に指定できます。",
+      options: [
+        { id: "none", label: "なし", none: true },
+        { id: "shorts", label: "ショーツ（レギュラー）", img: "regular-rise hipster shorts-style panties with a low-rise soft waistband, broad sides and short horizontal leg openings" },
+        { id: "highrise", label: "ハイウエストショーツ", img: "high-waisted shorts-style panties with a conspicuously tall waist panel and moderately shaped leg openings" },
+        { id: "briefs", label: "ブリーフ", img: "classic men's-style briefs with sharply angled leg openings, narrow hips and a subtle overlapping front fly seam" },
+        { id: "boxerbriefs", label: "ボクサーパンツ", img: "fitted stretch boxer briefs with a broad elastic waistband, close-cut short legs and a centered seam" },
+        { id: "trunks", label: "トランクス", img: "loose woven boxer shorts with a gathered waistband and distinctly wide, loose mid-thigh legs" }
       ]
     },
     {

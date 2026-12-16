@@ -3,7 +3,7 @@
 キャラクタービルダーの選択肢に表示するサンプル画像を、画像生成AIで作成するための指示書です。
 このファイルは `npm run guide`（`scripts/generate-image-guide.js`）で `public/js/data.js` から自動生成しています。選択肢を増減したら再生成してください。
 
-- 作成枚数：**173 枚**（20 カテゴリ）
+- 作成枚数：**201 枚**（24 カテゴリ）
 - 色見本で選ぶ項目（髪の色・目の色・肌の色・服の色）と、「なし」の選択肢には画像は不要です。
 
 ## 人からの作画指示
@@ -17,8 +17,8 @@
 サンプル画像は「どれを選ぶと何が変わるか」を見比べるための見本です。**比べたい部分以外はすべての画像で同じ**になるように作ります。
 
 1. **アニメ寄りの絵柄で統一する**：自然な頭身とシンプルで均一な線を使い、影は淡い一段階にとどめます。特定の作家風・極端なデフォルメ・凝った塗りは避けます。
-2. **基準モデルを固定する**：人物が写る画像は、すべて同じ「基準モデル」（中性的な20歳前後・明るいベージュの肌・焦げ茶の目・落ち着いた無表情）を使います。髪が写る画像の髪色は茶色（#6B4A35）に固定します。
-3. **服は顔のないグレーのマネキンに着せる**：服装の画像では人物の個性が入らないよう、顔も髪もないライトグレーのマネキンを使います。服の色は白〜グレー系の無彩色にし、色はサイト上で別に選ぶ前提とします（デニムなど素材そのものが色を表すものは除く）。
+2. **基準モデルを固定する**：年齢層と種族の見本を除き、人物が写る画像には同じ「基準モデル」（中性的な20歳前後・明るいベージュの肌・焦げ茶の目・落ち着いた無表情）を使います。髪が写る画像の髪色は茶色（#6B4A35）に固定します。
+3. **服装の見本はマネキンか平置きにする**：顔も髪もないライトグレーのマネキンを使います。下着は衣類だけを平置きで描きます。通常の服は白〜グレー系にし、素材固有の色と時代衣装・民族衣装の特徴を示す色は使えます。
 4. **見せたい部分を主役にする**：構図テンプレート（下表）に従い、比べたい部分がはっきり見える距離・角度で描きます。
 5. **背景・文字は入れない**：背景は無地のライトグレー（#F2F3F5）。文字・ロゴ・透かし・枠は入れません。
 6. **1つの選択肢につき完成画像を1枚**：下の「プロンプト一覧」の各ブロックが、そのまま1枚分の完成画像の指示です。
@@ -85,6 +85,9 @@ a smooth, featureless light-gray mannequin with standard adult proportions (no f
 | `mannequinKnee` | 頭〜膝・正面（グレーのマネキンに着用） | アウター |
 | `feet` | ふくらはぎ〜足先・斜め横 | 靴 |
 | `legs` | 腰〜足先・斜め前 | 靴下・レッグウェア |
+| `species` | 頭〜膝・斜め前（耳・翼・尾まで） | 種族 |
+| `historicalOutfit` | 全身・斜め前（衣装を着せたグレーのマネキン） | 時代衣装・民族衣装（一式） |
+| `undergarment` | 平置き・真上（衣類のみ） | 下着（ブラジャー）、下着（ショーツ・パンツ） |
 | `swatch` | 布地のアップ（柄見本） | 柄 |
 
 ## 5. 仕上がりの確認ポイント
@@ -98,6 +101,62 @@ a smooth, featureless light-gray mannequin with standard adult proportions (no f
 ## 6. プロンプト一覧
 
 ### 基本
+
+#### 種族（カテゴリID: `species` / 6枚 / 構図: 頭〜膝・斜め前（耳・翼・尾まで））
+
+**人間** → `public/images/species/human.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Three-quarter front view, from head to knees. Pull back enough to show defining anatomy such as the ears, wings or tail in full.
+One adult character: a human with rounded human ears and no supernatural features. Plain opaque neutral clothing, natural standing pose. Make the defining anatomy visible.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**エルフ** → `public/images/species/elf.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Three-quarter front view, from head to knees. Pull back enough to show defining anatomy such as the ears, wings or tail in full.
+One adult character: a graceful adult elf with very long, unmistakable pointed ears, fully visible. Plain opaque neutral clothing, natural standing pose. Make the defining anatomy visible.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ドワーフ** → `public/images/species/dwarf.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Three-quarter front view, from head to knees. Pull back enough to show defining anatomy such as the ears, wings or tail in full.
+One adult character: a short, stocky adult fantasy dwarf with a broad build and a thick braided beard. Plain opaque neutral clothing, natural standing pose. Make the defining anatomy visible.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**妖精** → `public/images/species/fairy.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Three-quarter front view, from head to knees. Pull back enough to show defining anatomy such as the ears, wings or tail in full.
+One adult character: a tiny adult fairy with two pairs of translucent veined wings and a delicate build. Plain opaque neutral clothing, natural standing pose. Make the defining anatomy visible.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**オーク** → `public/images/species/orc.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Three-quarter front view, from head to knees. Pull back enough to show defining anatomy such as the ears, wings or tail in full.
+One adult character: a broad adult orc with muted green skin, a broad jaw and two modest upturned lower tusks. Plain opaque neutral clothing, natural standing pose. Make the defining anatomy visible.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**竜人** → `public/images/species/dragonkin.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Three-quarter front view, from head to knees. Pull back enough to show defining anatomy such as the ears, wings or tail in full.
+One adult character: an adult humanoid dragonfolk character with subtle facial scales, swept-back horns and a visible reptilian tail. Plain opaque neutral clothing, natural standing pose. Make the defining anatomy visible.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
 
 #### 年齢層（カテゴリID: `age` / 6枚 / 構図: 頭〜肩のバストアップ・正面）
 
@@ -818,6 +877,125 @@ No text, no letters, no labels, no logos, no watermark, no signature, no frame o
 
 ### 服装
 
+#### 時代衣装・民族衣装（一式）（カテゴリID: `costume` / 13枚 / 構図: 全身・斜め前（衣装を着せたグレーのマネキン））
+
+**十二単** → `public/images/costume/junihitoe.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Full-length catalog view, slightly three-quarter front, with room around the widest sleeves, headwear and hem.
+A smooth, featureless light-gray mannequin with standard adult proportions (no face, no hair) wearing a late-Heian Japanese jūnihitoe court ensemble with many softly colored layered collars, long sleeves and a trailing white mo skirt. Use historically informed fabric, colors and construction. Show the garments without props or weapons.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**束帯** → `public/images/costume/sokutai.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Full-length catalog view, slightly three-quarter front, with room around the widest sleeves, headwear and hem.
+A smooth, featureless light-gray mannequin with standard adult proportions (no face, no hair) wearing a late-Heian Japanese civil court sokutai with a dark round-neck outer robe, white wide trousers, black court cap and long trailing under-robe. Use historically informed fabric, colors and construction. Show the garments without props or weapons.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**唐の宮廷衣装** → `public/images/costume/tang.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Full-length catalog view, slightly three-quarter front, with room around the widest sleeves, headwear and hem.
+A smooth, featureless light-gray mannequin with standard adult proportions (no face, no hair) wearing a Tang-dynasty Chinese court ensemble with a short jacket, a high-waisted long skirt and a silk stole draped over both arms. Use historically informed fabric, colors and construction. Show the garments without props or weapons.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**南宋の褙子** → `public/images/costume/song.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Full-length catalog view, slightly three-quarter front, with room around the widest sleeves, headwear and hem.
+A smooth, featureless light-gray mannequin with standard adult proportions (no face, no hair) wearing a Southern Song Chinese ensemble with a long straight open-front beizi jacket, narrow sleeves and a wrapped skirt. Use historically informed fabric, colors and construction. Show the garments without props or weapons.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**コタルディ** → `public/images/costume/cotehardie.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Full-length catalog view, slightly three-quarter front, with room around the widest sleeves, headwear and hem.
+A smooth, featureless light-gray mannequin with standard adult proportions (no face, no hair) wearing a late-medieval western European côte-hardie, a fitted full-length gown with close sleeves and a row of small front buttons. Use historically informed fabric, colors and construction. Show the garments without props or weapons.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ウプランド** → `public/images/costume/houppelande.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Full-length catalog view, slightly three-quarter front, with room around the widest sleeves, headwear and hem.
+A smooth, featureless light-gray mannequin with standard adult proportions (no face, no hair) wearing an early-15th-century Burgundian houppelande with a high collar, a belted full skirt and long, wide hanging sleeves. Use historically informed fabric, colors and construction. Show the garments without props or weapons.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**セルジューク朝風の宮廷衣装** → `public/images/costume/seljuk.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Full-length catalog view, slightly three-quarter front, with room around the widest sleeves, headwear and hem.
+A smooth, featureless light-gray mannequin with standard adult proportions (no face, no hair) wearing a medieval Iranian court ensemble inspired by Seljuq art, with a crossed-front patterned silk caftan belted at the waist, fitted trousers and soft boots. Use historically informed fabric, colors and construction. Show the garments without props or weapons.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**マムルーク朝風の儀礼服** → `public/images/costume/mamluk.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Full-length catalog view, slightly three-quarter front, with room around the widest sleeves, headwear and hem.
+A smooth, featureless light-gray mannequin with standard adult proportions (no face, no hair) wearing a Mamluk-inspired ceremonial robe with a floor-length open silk layer, repeated ogival floral medallions and a plain ankle-length under-robe. Use historically informed fabric, colors and construction. Show the garments without props or weapons.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**大鎧** → `public/images/costume/oyoroi.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Full-length catalog view, slightly three-quarter front, with room around the widest sleeves, headwear and hem.
+A smooth, featureless light-gray mannequin with standard adult proportions (no face, no hair) wearing a Japanese samurai ō-yoroi with a box-shaped lacquered lamellar cuirass, broad rectangular shoulder guards, a four-sided divided skirt and a kabuto helmet. Use historically informed fabric, colors and construction. Show the garments without props or weapons.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**胴丸** → `public/images/costume/domaru.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Full-length catalog view, slightly three-quarter front, with room around the widest sleeves, headwear and hem.
+A smooth, featureless light-gray mannequin with standard adult proportions (no face, no hair) wearing a Japanese samurai dō-maru with a close-fitting wraparound lamellar cuirass fastened at the right side, a many-panel skirt and a simple kabuto helmet. Use historically informed fabric, colors and construction. Show the garments without props or weapons.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ʻAhu ʻula（羽根のケープ）** → `public/images/costume/ahuula.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Full-length catalog view, slightly three-quarter front, with room around the widest sleeves, headwear and hem.
+A smooth, featureless light-gray mannequin with standard adult proportions (no face, no hair) wearing a Native Hawaiian aliʻi ceremonial ensemble with a curved ʻahu ʻula feather cloak, natural red and yellow geometric featherwork and a plain barkcloth wrap. Use historically informed fabric, colors and construction. Show the garments without props or weapons.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**Pāʻū（カパの巻きスカート）** → `public/images/costume/pau.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Full-length catalog view, slightly three-quarter front, with room around the widest sleeves, headwear and hem.
+A smooth, featureless light-gray mannequin with standard adult proportions (no face, no hair) wearing a Native Hawaiian pāʻū wrapped skirt in ochre kapa barkcloth, with hand-stamped geometric bands and a simple opaque neutral display top. Use historically informed fabric, colors and construction. Show the garments without props or weapons.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**Taʻovala（腰に巻く敷物）** → `public/images/costume/taovala.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Full-length catalog view, slightly three-quarter front, with room around the widest sleeves, headwear and hem.
+A smooth, featureless light-gray mannequin with standard adult proportions (no face, no hair) wearing a Tongan formal ensemble with a rectangular woven pandanus taʻovala waist mat tied with a cord over a long plain tupenu wrap and a collared shirt. Use historically informed fabric, colors and construction. Show the garments without props or weapons.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
 #### トップス（カテゴリID: `tops` / 17枚 / 構図: 頭〜膝・正面（グレーのマネキンに着用））
 
 **Tシャツ** → `public/images/tops/tshirt.webp`
@@ -1163,6 +1341,91 @@ No text, no letters, no labels, no logos, no watermark, no signature, no frame o
 Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
 Front view from the top of the head to the knees.
 A smooth, featureless light-gray mannequin with standard adult proportions (no face, no hair) wearing a long cape fastened at the neck, reaching the knees over a plain white crew-neck T-shirt and plain light-gray trousers. The item is rendered in plain neutral tones (white, light gray, mid gray or charcoal) with no prints, unless the item description names a specific color or material.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+#### 下着（ブラジャー）（カテゴリID: `bra` / 4枚 / 構図: 平置き・真上（衣類のみ））
+
+**ブラジャー（スタンダード）** → `public/images/bra/standard.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with the garment alone and its entire outline visible.
+Show a standard opaque full-cup bra with two softly molded cups, a narrow center bridge and two adjustable shoulder straps. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ノンワイヤーブラ** → `public/images/bra/wireless.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with the garment alone and its entire outline visible.
+Show a soft wireless bra with two triangular fabric cups, a V neckline, broad soft elastic underband and shoulder straps. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**スポーツブラ** → `public/images/bra/sports.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with the garment alone and its entire outline visible.
+Show a high-neck sports bra with a broad seamless front panel, wide supportive straps and a visible racerback band. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ストラップレスブラ** → `public/images/bra/strapless.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with the garment alone and its entire outline visible.
+Show an opaque strapless bra with two structured cups, a wide support band and absolutely no straps. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+#### 下着（ショーツ・パンツ）（カテゴリID: `underwear` / 5枚 / 構図: 平置き・真上（衣類のみ））
+
+**ショーツ（レギュラー）** → `public/images/underwear/shorts.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with the garment alone and its entire outline visible.
+Show regular-rise hipster shorts-style panties with a low-rise soft waistband, broad sides and short horizontal leg openings. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ハイウエストショーツ** → `public/images/underwear/highrise.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with the garment alone and its entire outline visible.
+Show high-waisted shorts-style panties with a conspicuously tall waist panel and moderately shaped leg openings. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ブリーフ** → `public/images/underwear/briefs.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with the garment alone and its entire outline visible.
+Show classic men's-style briefs with sharply angled leg openings, narrow hips and a subtle overlapping front fly seam. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ボクサーパンツ** → `public/images/underwear/boxerbriefs.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with the garment alone and its entire outline visible.
+Show fitted stretch boxer briefs with a broad elastic waistband, close-cut short legs and a centered seam. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**トランクス** → `public/images/underwear/trunks.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with the garment alone and its entire outline visible.
+Show loose woven boxer shorts with a gathered waistband and distinctly wide, loose mid-thigh legs. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment, without a person, mannequin or hanger.
 No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
 ```
 

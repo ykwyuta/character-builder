@@ -2,7 +2,8 @@
 
 髪型・前髪・髪の色・目の形・目の色・表情から、トップス・ボトムス・アウター・靴・小物・ポーズまで、**サンプル画像を見ながらプルダウンで選んで**キャラクター設定を組み立てる静的サイトです。スマートフォンでの操作を前提に作っています。
 
-- **テンプレート集**（セーラー服の女子高生・ビジネスマン・袴の剣士・見習い魔法使いなど23種類）から始めて、気になる項目だけ変えられます
+- **テンプレート集**（セーラー服の女子高生・ビジネスマン・袴の剣士・見習い魔法使い・森のエルフ・平安の女房など36種類）から始めて、気になる項目だけ変えられます
+- 服装では、上下の下着を別々に選べます。時代衣装・民族衣装を選ぶと、トップス・ボトムス・アウターの代わりに衣装一式を使います。基本の「種族」でエルフや竜人なども選べます。
 - 各項目をタップすると、サンプル画像の一覧が開きます（スマホでは画面下から出るシート）。虫眼鏡ボタンで画像を大きく表示できます
 - 色の項目（髪・目・肌・服）は色見本から選びます
 - 選んだ内容は「キャラクターシート」にまとまり、**日本語の設定メモ**と**画像生成AI向けの英文プロンプト**（キーワードの羅列ではなく、普通の英語の文章で人物を描写する形式）をコピーできます
@@ -46,3 +47,14 @@ npm run deploy         # 公開（https://character-builder.<アカウント>.wo
 画像が置かれていない選択肢には「画像準備中」の仮の絵が表示されるので、画像がそろう前から公開できます。
 
 `public/js/data.js` で選択肢を追加・変更したら、`public/js/prompt.js` にその選択肢の英語表現も追加し、`npm run guide` で指示書を作り直してください（表現の書き漏れは `npm run check-images` で見つかります）。
+
+## 衣装見本の参考資料
+
+見本は各資料を参考に描いたイラストです。現存資料が織物や図像の場合は、それを手がかりに衣装の形を補っています。
+
+- 平安の装束。[風俗博物館「十二単の変遷」](https://costume.iz2.or.jp/column/595.html)・[「公卿冬束帯」](https://www.iz2.or.jp/fukushoku/f_disp.php?page_no=0000026)
+- 唐と南宋の服。[メトロポリタン美術館の唐代の人物像解説](https://resources.metmuseum.org/resources/metpublications/pdf/Spirit_and_Ritual_The_Morse_Collection_of_Ancient_Chinese_Art.pdf#page=59)・[中国絲綢博物館「素羅背子」](https://www.chinasilkmuseum.com/zggd/info_21.aspx?itemid=1830)
+- 中世後期の西欧の服。[Fashion Institute of Technologyの衣服解説](https://fashionhistory.fitnyc.edu/1400-1420-artist-unknown-saddle/)
+- セルジューク朝とマムルーク朝の服。[メトロポリタン美術館「Court and Cosmos」](https://www.metmuseum.org/met-publications/court-and-cosmos)・[マムルーク朝の絹織物解説](https://resources.metmuseum.org/resources/metpublications/pdf/Masterpieces_from_the_Department_of_Islamic_Art_in_The_Metropolitan_Museum_of_Art.pdf#page=183)
+- 大鎧と胴丸。[メトロポリタン美術館「Armor (Yoroi)」](https://www.metmuseum.org/art/collection/search/35694)・[「Art of the Samurai」](https://resources.metmuseum.org/resources/metpublications/pdf/Art_of_the_Samurai_Japanese_Arms_and_Armor_1156_1868.pdf#page=52)
+- ハワイとトンガの服。[ビショップ博物館の ʻAhu ʻula](https://www.bishopmuseum.org/explore/ethnology/)・[スミソニアンのカパの資料](https://collections.si.edu/search/detail/edanmdm:nmnhanthropology_8459187)・[テ・パパの Taʻovala](https://collections.tepapa.govt.nz/object/148269)
