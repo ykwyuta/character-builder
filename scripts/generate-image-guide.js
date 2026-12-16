@@ -15,6 +15,8 @@ vm.runInNewContext(fs.readFileSync(path.join(root, "public/js/data.js"), "utf8")
 vm.runInNewContext(fs.readFileSync(path.join(root, "public/js/templates.js"), "utf8"), ctx);
 const DATA = ctx.window.CHARACTER_DATA;
 const TEMPLATES = ctx.window.CHARACTER_TEMPLATES;
+vm.runInNewContext(fs.readFileSync(path.join(root, "public/js/prompt.js"), "utf8"), ctx);
+const PROMPT = ctx.window.CHARACTER_PROMPT;
 
 /* ---------- 共通ルール ---------- */
 const STYLE =
@@ -150,7 +152,16 @@ if (process.argv.includes("--check")) {
       if (Array.isArray(v) !== !!m.c.multi) { bad++; console.log(`テンプレート ${t.id}: ${cid} は${m.c.multi ? "配列" : "単一の値"}で指定してください`); }
     });
   });
-  console.log(bad ? `テンプレートに ${bad} 件の問題があります` : `テンプレート ${TEMPLATES.templates.length} 件：問題なし`);
+  // 英文プロンプトの表現が全選択肢にあるか（gender は代名詞の切り替えに使うので対象外）
+  DATA.categories.forEach((c) => {
+    if (c.id === "gender") return;
+    const table = PROMPT.PHRASES[c.id];
+    const opts = c.optionsFrom ? DATA.categories.find((x) => x.id === c.optionsFrom).options : c.options;
+    opts.forEach((o) => {
+      if (!table || !(o.id in table)) { bad++; console.log(`prompt.js: ${c.id}.${o.id} の英文表現がありません`); }
+    });
+  });
+  console.log(bad ? `${bad} 件の問題があります` : `テンプレート ${TEMPLATES.templates.length} 件・英文表現：問題なし`);
   process.exitCode = bad ? 1 : 0;
   return;
 }
