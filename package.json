@@ -1,0 +1,15 @@
+{
+  "name": "character-builder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "サンプル画像から選んでキャラクター設定を組み立てる静的サイト",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "guide": "node scripts/generate-image-guide.js",
+    "check-images": "node scripts/generate-image-guide.js --check"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
