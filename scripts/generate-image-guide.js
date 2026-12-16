@@ -111,6 +111,21 @@ const SHOTS = {
     framing: "From the hips down to the floor, slight three-quarter front view, standing.",
     subject: (o) => `The legs of ${MANNEQUIN} wearing a plain light-gray mini skirt and plain white sneakers, with ${o.img}. The legwear is mid gray or charcoal.`
   },
+  species: {
+    ja: "頭〜膝・斜め前（耳・翼・尾まで）",
+    framing: "Three-quarter front view, from head to knees. Pull back enough to show defining anatomy such as the ears, wings or tail in full.",
+    subject: (o) => `One adult character: ${o.img}. Plain opaque neutral clothing, natural standing pose. Make the defining anatomy visible.`
+  },
+  historicalOutfit: {
+    ja: "全身・斜め前（衣装を着せたグレーのマネキン）",
+    framing: "Full-length catalog view, slightly three-quarter front, with room around the widest sleeves, headwear and hem.",
+    subject: (o) => `${cap(MANNEQUIN)} wearing ${o.img}. Use historically informed fabric, colors and construction. Show the garments without props or weapons.`
+  },
+  undergarment: {
+    ja: "平置き・真上（衣類のみ）",
+    framing: "Straight overhead flat lay on the background, with the garment alone and its entire outline visible.",
+    subject: (o) => `Show ${o.img}. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment, without a person, mannequin or hanger.`
+  },
   swatch: {
     ja: "布地のアップ（柄見本）",
     framing: "Flat, straight-on close-up of a piece of fabric filling the entire frame, no folds.",
@@ -189,8 +204,8 @@ md.push(`# サンプル画像 作成指示書
 サンプル画像は「どれを選ぶと何が変わるか」を見比べるための見本です。**比べたい部分以外はすべての画像で同じ**になるように作ります。
 
 1. **アニメ寄りの絵柄で統一する**：自然な頭身とシンプルで均一な線を使い、影は淡い一段階にとどめます。特定の作家風・極端なデフォルメ・凝った塗りは避けます。
-2. **基準モデルを固定する**：人物が写る画像は、すべて同じ「基準モデル」（中性的な20歳前後・明るいベージュの肌・焦げ茶の目・落ち着いた無表情）を使います。髪が写る画像の髪色は茶色（#6B4A35）に固定します。
-3. **服は顔のないグレーのマネキンに着せる**：服装の画像では人物の個性が入らないよう、顔も髪もないライトグレーのマネキンを使います。服の色は白〜グレー系の無彩色にし、色はサイト上で別に選ぶ前提とします（デニムなど素材そのものが色を表すものは除く）。
+2. **基準モデルを固定する**：年齢層と種族の見本を除き、人物が写る画像には同じ「基準モデル」（中性的な20歳前後・明るいベージュの肌・焦げ茶の目・落ち着いた無表情）を使います。髪が写る画像の髪色は茶色（#6B4A35）に固定します。
+3. **服装の見本はマネキンか平置きにする**：顔も髪もないライトグレーのマネキンを使います。下着は衣類だけを平置きで描きます。通常の服は白〜グレー系にし、素材固有の色と時代衣装・民族衣装の特徴を示す色は使えます。
 4. **見せたい部分を主役にする**：構図テンプレート（下表）に従い、比べたい部分がはっきり見える距離・角度で描きます。
 5. **背景・文字は入れない**：背景は無地のライトグレー（#F2F3F5）。文字・ロゴ・透かし・枠は入れません。
 6. **1つの選択肢につき完成画像を1枚**：下の「プロンプト一覧」の各ブロックが、そのまま1枚分の完成画像の指示です。

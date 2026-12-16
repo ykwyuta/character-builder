@@ -4,6 +4,7 @@
   var DATA = window.CHARACTER_DATA;
   var TPL = window.CHARACTER_TEMPLATES || { sections: [], templates: [] };
   var STORAGE_KEY = "character-builder:v1";
+  var OUTFIT_LAYERS = ["tops", "bottoms", "outer"];
   var IMAGE_EXTS = ["webp", "png", "jpg"];
 
   /* ---------- データの下準備 ---------- */
@@ -35,6 +36,7 @@
         out[cid] = v;
       }
     });
+    if (out.costume) OUTFIT_LAYERS.forEach(function (id) { delete out[id]; });
     return out;
   }
 
@@ -300,7 +302,7 @@
   }
 
   /* ---------- テンプレート ---------- */
-  var THUMB_CATS = ["hairstyle", "tops", "outer", "bottoms"];
+  var THUMB_CATS = ["species", "costume", "hairstyle", "tops", "outer", "bottoms"];
   var DOT_CATS = ["hairColor", "eyeColor", "mainColor", "subColor"];
 
   function openTemplates() {
@@ -444,7 +446,15 @@
       renderPickerOptions();
     } else {
       if (o) state[c.id] = o.id; else delete state[c.id];
-      commit(c);
+      if (o && c.id === "costume") {
+        OUTFIT_LAYERS.forEach(function (id) { delete state[id]; });
+        commit();
+      } else if (o && state.costume && OUTFIT_LAYERS.indexOf(c.id) !== -1) {
+        delete state.costume;
+        commit();
+      } else {
+        commit(c);
+      }
       closePicker();
     }
   }
@@ -547,8 +557,11 @@
   function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
 
   $("btn-random").addEventListener("click", function () {
-    var allFilled = cats.every(function (c) { return state[c.id] != null; });
-    cats.forEach(function (c) {
+    var randomCats = cats.filter(function (c) {
+      return c.random !== false && (!state.costume || OUTFIT_LAYERS.indexOf(c.id) === -1);
+    });
+    var allFilled = randomCats.every(function (c) { return state[c.id] != null; });
+    randomCats.forEach(function (c) {
       if (!allFilled && state[c.id] != null) return;
       // 地毛・現実的な色がある項目は、おまかせではそちらから選ぶ
       var pool = c.sections ? c.options.filter(function (o) { return o.section === "natural"; }) : c.options;
@@ -556,9 +569,11 @@
       state[c.id] = c.multi ? [o.id] : o.id;
     });
     // 上下一体のトップスとボトムスの整合をとる
-    var tops = state.tops;
-    if (ONE_PIECE_TOPS.indexOf(tops) !== -1) state.bottoms = "none";
-    else if (state.bottoms === "none") state.bottoms = pick(catById.bottoms.options.filter(function (o) { return !o.none; })).id;
+    if (!state.costume) {
+      var tops = state.tops;
+      if (ONE_PIECE_TOPS.indexOf(tops) !== -1) state.bottoms = "none";
+      else if (state.bottoms === "none") state.bottoms = pick(catById.bottoms.options.filter(function (o) { return !o.none; })).id;
+    }
     commit();
     toast(allFilled ? "すべてをランダムに選び直しました" : "未選択の項目をランダムに埋めました");
   });
