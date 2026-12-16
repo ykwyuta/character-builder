@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="髪型・目の色・髪の色・服装までサンプル画像を見ながら選んで、思い通りのキャラクター設定を組み立てるツール">
+  <title>キャラクタービルダー</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='26' r='14' fill='%235b5bd6'/%3E%3Cpath d='M8 60c2-14 12-20 24-20s22 6 24 20z' fill='%235b5bd6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="title">キャラクタービルダー</h1>
+    <div class="top-actions">
+      <button type="button" class="btn btn-ghost" id="btn-random" title="未選択の項目をランダムに埋めます">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+        <span>おまかせ</span>
+      </button>
+      <button type="button" class="btn btn-ghost" id="btn-reset">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg>
+        <span>リセット</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="groupnav" id="groupnav" aria-label="カテゴリ"></nav>
+
+  <main class="layout">
+    <div class="builder" id="builder"></div>
+
+    <aside class="sheet" id="sheet" aria-labelledby="sheet-title">
+      <div class="sheet-inner">
+        <div class="sheet-head">
+          <h2 id="sheet-title">キャラクターシート</h2>
+          <span class="progress" id="progress"></span>
+        </div>
+        <div class="collage" id="collage"></div>
+        <dl class="summary" id="summary"></dl>
+
+        <section class="out">
+          <div class="out-head">
+            <h3>設定メモ（日本語）</h3>
+            <button type="button" class="btn btn-small" data-copy="out-ja">コピー</button>
+          </div>
+          <textarea id="out-ja" readonly rows="6"></textarea>
+        </section>
+        <section class="out">
+          <div class="out-head">
+            <h3>画像生成用プロンプト（英語）</h3>
+            <button type="button" class="btn btn-small" data-copy="out-en">コピー</button>
+          </div>
+          <textarea id="out-en" readonly rows="5"></textarea>
+        </section>
+        <button type="button" class="btn btn-primary btn-block" id="btn-share">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>
+          この組み合わせのURLをコピー
+        </button>
+      </div>
+    </aside>
+  </main>
+
+  <div class="bottombar" id="bottombar">
+    <span class="bottombar-progress" id="bottom-progress"></span>
+    <button type="button" class="btn btn-primary" id="btn-to-sheet">キャラクターシートを見る</button>
+  </div>
+
+  <dialog class="picker" id="picker" aria-labelledby="picker-title">
+    <div class="picker-panel">
+      <div class="picker-head">
+        <div class="picker-grip" aria-hidden="true"></div>
+        <h2 id="picker-title"></h2>
+        <button type="button" class="icon-btn" id="picker-zoom" aria-pressed="false" title="サンプルを大きく表示">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg>
+          <span class="sr-only">サンプルを大きく表示</span>
+        </button>
+        <button type="button" class="icon-btn" id="picker-close">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          <span class="sr-only">閉じる</span>
+        </button>
+      </div>
+      <p class="picker-hint" id="picker-hint"></p>
+      <div class="picker-body" id="picker-body"></div>
+      <div class="picker-foot" id="picker-foot" hidden>
+        <button type="button" class="btn" id="picker-clear">選択を外す</button>
+        <button type="button" class="btn btn-primary" id="picker-done">決定</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
