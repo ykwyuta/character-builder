@@ -37,18 +37,34 @@ window.CHARACTER_DATA = {
         { id: "dwarf", label: "ドワーフ", img: "a short, stocky adult fantasy dwarf with a broad build and a thick braided beard" },
         { id: "fairy", label: "妖精", img: "a tiny adult fairy with two pairs of translucent veined wings and a delicate build" },
         { id: "orc", label: "オーク", img: "a broad adult orc with muted green skin, a broad jaw and two modest upturned lower tusks" },
-        { id: "dragonkin", label: "竜人", img: "an adult humanoid dragonfolk character with subtle facial scales, swept-back horns and a visible reptilian tail" }
+        { id: "dragonkin", label: "竜人", img: "an adult humanoid dragonfolk character with subtle facial scales, swept-back horns and a visible reptilian tail" },
+        { id: "vampire", label: "吸血鬼", img: "a pale adult vampire with two small pointed fangs and subtly pointed ears" },
+        { id: "werewolf", label: "人狼", img: "an adult wolf-headed humanoid with gray fur, pointed wolf ears and a bushy tail" },
+        { id: "merfolk", label: "人魚", img: "an adult merfolk character with fin-shaped ears, an opaque sleeveless shirt and a scaly silver-blue fish tail in place of legs" },
+        { id: "centaur", label: "ケンタウロス", img: "an adult centaur, human upper body in a plain shirt joined at the waist to a full horse body with four legs" },
+        { id: "satyr", label: "サテュロス", img: "an adult satyr with small goat horns, fur-covered goat legs and hooves" },
+        { id: "golem", label: "ゴーレム", img: "a broad adult humanoid golem in a plain tunic, built of warm pale stone blocks with visible joints" },
+        { id: "android", label: "アンドロイド", img: "a humanlike adult android with white ceramic shell panels, visible seams and small luminous eyes" },
+        { id: "harpy", label: "ハーピー", img: "an adult harpy with feathered wing-arms and birdlike lower legs, wearing a modest plain tunic" },
+        { id: "oni", label: "鬼", img: "an adult Japanese-folklore-inspired oni character in a plain modest gray outfit, with coral-red skin, two short forehead horns and a stout build" },
+        { id: "slime", label: "スライム人", img: "an adult humanoid made of soft translucent turquoise gel wearing a plain opaque gray tunic, with a smooth rounded silhouette" }
       ]
     },
     {
       id: "age", group: "basic", label: "年齢層", type: "image", shot: "portrait",
       options: [
+        { id: "toddler", label: "幼児（2〜4歳）", img: "a toddler around three years old with round cheeks and toddler proportions" },
+        { id: "earlyschool", label: "小学校低学年（6〜7歳）", img: "a young school-age child around six, with soft cheeks and a small chin" },
         { id: "child", label: "子ども（〜12歳）", img: "a child around 8 years old" },
+        { id: "preteen", label: "小学校高学年（10〜12歳）", img: "a preteen around eleven with a longer face than a younger child" },
+        { id: "earlyteen", label: "10代前半（13〜15歳）", img: "an early teenager around fourteen with a soft youthful jawline" },
         { id: "teen", label: "10代", img: "a teenager around 16 years old" },
+        { id: "youngadult", label: "成人初期（18〜19歳）", img: "a young adult around nineteen with a mature but youthful face" },
         { id: "twenties", label: "20代", img: "a young adult around 25 years old" },
         { id: "thirties", label: "30〜40代", img: "an adult around 38 years old" },
         { id: "middle", label: "50〜60代", img: "a middle-aged adult around 55 years old with subtle wrinkles" },
-        { id: "elder", label: "高齢", img: "an elderly person around 75 years old with wrinkles and gray hair" }
+        { id: "elder", label: "高齢", img: "an elderly person around 75 years old with wrinkles and gray hair" },
+        { id: "veryelder", label: "80代以上", img: "a dignified older adult around eighty-five, with pronounced fine creases and white hair" }
       ]
     },
     {
@@ -57,7 +73,9 @@ window.CHARACTER_DATA = {
         { id: "short", label: "低め", desc: "〜150cm くらい" },
         { id: "average", label: "平均的", desc: "160cm 前後" },
         { id: "tall", label: "高め", desc: "175cm 前後" },
-        { id: "verytall", label: "とても高い", desc: "185cm 以上" }
+        { id: "verytall", label: "とても高い", desc: "185cm 以上" },
+        { id: "veryshort", label: "かなり低め", desc: "140cm 前後" },
+        { id: "towering", label: "かなり高め", desc: "195cm 以上" }
       ]
     },
     {
@@ -68,19 +86,38 @@ window.CHARACTER_DATA = {
         { id: "athletic", label: "筋肉質", img: "an athletic, visibly muscular body build" },
         { id: "sturdy", label: "がっしり", img: "a broad-shouldered, sturdy and solid body build" },
         { id: "chubby", label: "ぽっちゃり", img: "a soft, chubby, plump body build" },
-        { id: "petite", label: "小柄", img: "a small, petite body build with short limbs" }
+        { id: "petite", label: "小柄", img: "a small, petite body build with short limbs" },
+        { id: "lanky", label: "ひょろっとした体型", img: "a lanky build with very long limbs and narrow shoulders" },
+        { id: "wiry", label: "細マッチョ", img: "a lean wiry build with visibly toned limbs" },
+        { id: "broad", label: "肩幅が広い", img: "a broad-shouldered build with a straight torso" },
+        { id: "pear", label: "下半身がしっかり", img: "a build with hips visibly broader than the shoulders" },
+        { id: "hourglass", label: "くびれがある", img: "a balanced build with a visibly defined waist" },
+        { id: "stocky", label: "ずんぐりした体型", img: "a compact broad build with short sturdy limbs" }
       ]
     },
     {
       id: "skin", group: "basic", label: "肌の色", type: "color",
+      sections: { natural: "自然な肌色", fantasy: "ファンタジー" },
       options: [
-        { id: "fair", label: "色白", hex: "#F8E4D6" },
-        { id: "light", label: "明るい肌", hex: "#EFCDB2" },
-        { id: "medium", label: "標準", hex: "#DDB08A" },
-        { id: "tan", label: "小麦色", hex: "#C48B5F" },
-        { id: "brown", label: "褐色", hex: "#8F5B3A" },
-        { id: "dark", label: "濃い褐色", hex: "#5A3622" },
-        { id: "pale", label: "青白い", hex: "#E4E2EA" }
+        { id: "fair", label: "色白", hex: "#F8E4D6", section: "natural" },
+        { id: "light", label: "明るい肌", hex: "#EFCDB2", section: "natural" },
+        { id: "medium", label: "標準", hex: "#DDB08A", section: "natural" },
+        { id: "tan", label: "小麦色", hex: "#C48B5F", section: "natural" },
+        { id: "brown", label: "褐色", hex: "#8F5B3A", section: "natural" },
+        { id: "dark", label: "濃い褐色", hex: "#5A3622", section: "natural" },
+        { id: "pale", label: "青白い", hex: "#E4E2EA", section: "natural" },
+        { id: "ivory", label: "アイボリー", hex: "#F5DCC4", section: "natural" },
+        { id: "rosy", label: "明るいローズ", hex: "#EBC1B6", section: "natural" },
+        { id: "golden", label: "明るい黄み", hex: "#E2BC9A", section: "natural" },
+        { id: "olive", label: "オリーブ系", hex: "#C6A07A", section: "natural" },
+        { id: "honey", label: "ハニー", hex: "#B88352", section: "natural" },
+        { id: "copper", label: "カッパー", hex: "#A86949", section: "natural" },
+        { id: "umber", label: "アンバー", hex: "#754C39", section: "natural" },
+        { id: "espresso", label: "エスプレッソ", hex: "#3B2624", section: "natural" },
+        { id: "ash", label: "灰色", hex: "#93929C", section: "fantasy" },
+        { id: "moss", label: "モスグリーン", hex: "#74845A", section: "fantasy" },
+        { id: "lavender", label: "ラベンダー", hex: "#AFA1D0", section: "fantasy" },
+        { id: "teal", label: "青緑", hex: "#569C9D", section: "fantasy" }
       ]
     },
 
@@ -92,7 +129,12 @@ window.CHARACTER_DATA = {
         { id: "oval", label: "卵型", img: "a balanced oval face shape" },
         { id: "long", label: "面長", img: "a long, narrow face shape" },
         { id: "square", label: "四角（エラ張り）", img: "a square face shape with a strong, angular jawline" },
-        { id: "heart", label: "逆三角（シャープ）", img: "a heart-shaped face with a wide forehead and a narrow pointed chin" }
+        { id: "heart", label: "逆三角（シャープ）", img: "a heart-shaped face with a wide forehead and a narrow pointed chin" },
+        { id: "diamond", label: "ひし形", img: "a diamond face shape with wide cheekbones and a narrow forehead and chin" },
+        { id: "oblong", label: "長方形", img: "a rectangular face shape with straight sides and an angular wide jaw" },
+        { id: "triangle", label: "三角形（下広がり）", img: "a triangular face shape with a narrow forehead and a broad jaw" },
+        { id: "softsquare", label: "丸みのある四角", img: "a soft square face shape with a wide rounded jaw" },
+        { id: "shortoval", label: "短めの卵型", img: "a short oval face shape with a small rounded chin" }
       ]
     },
     {
@@ -103,7 +145,13 @@ window.CHARACTER_DATA = {
         { id: "droopy", label: "たれ目", img: "eyes with outer corners gently drooping downward (droopy eyes)" },
         { id: "almond", label: "切れ長", img: "long, narrow, almond-shaped eyes" },
         { id: "narrow", label: "細目（糸目）", img: "very thin, almost closed narrow eyes" },
-        { id: "halfclosed", label: "ジト目（半目）", img: "half-lidded eyes with the upper lids covering the top half of the irises" }
+        { id: "halfclosed", label: "ジト目（半目）", img: "half-lidded eyes with the upper lids covering the top half of the irises" },
+        { id: "hooded", label: "目尻を覆うまぶた", img: "eyes with an upper eyelid fold that partly covers the lid space" },
+        { id: "monolid", label: "一重まぶた", img: "open eyes with a smooth upper eyelid without a crease" },
+        { id: "doublelid", label: "くっきり二重", img: "eyes with a clear double-eyelid crease" },
+        { id: "deepset", label: "奥まった目", img: "deep-set eyes with a prominent brow bone" },
+        { id: "wide", label: "横幅が広い目", img: "elongated wide-set eyes with even curving lids" },
+        { id: "sleepy", label: "眠たげな目", img: "relaxed sleepy eyes with soft heavy upper lids and neutral corners" }
       ]
     },
     {
@@ -119,12 +167,30 @@ window.CHARACTER_DATA = {
         { id: "blue", label: "青", hex: "#4A72A8", section: "natural" },
         { id: "lightblue", label: "淡い青", hex: "#8DB3CF", section: "natural" },
         { id: "gray", label: "灰", hex: "#8C939B", section: "natural" },
+        { id: "chestnut", label: "栗茶", hex: "#77503B", section: "natural" },
+        { id: "honeybrown", label: "蜂蜜色", hex: "#B79554", section: "natural" },
+        { id: "olive", label: "オリーブ", hex: "#74764A", section: "natural" },
+        { id: "sage", label: "セージ", hex: "#9BAE92", section: "natural" },
+        { id: "seagreen", label: "灰緑", hex: "#668B81", section: "natural" },
+        { id: "slateblue", label: "スレートブルー", hex: "#547482", section: "natural" },
+        { id: "icegray", label: "アイスグレー", hex: "#BBCAD4", section: "natural" },
+        { id: "silvergray", label: "シルバーグレー", hex: "#A3A3AC", section: "natural" },
+        { id: "navy", label: "深い紺", hex: "#31456D", section: "natural" },
         { id: "gold", label: "金", hex: "#E6C14A", section: "fantasy" },
         { id: "red", label: "赤", hex: "#C0323A", section: "fantasy" },
         { id: "purple", label: "紫", hex: "#7B4BB0", section: "fantasy" },
         { id: "pink", label: "ピンク", hex: "#E07AA8", section: "fantasy" },
         { id: "vividblue", label: "鮮やかな青", hex: "#2F6BE0", section: "fantasy" },
-        { id: "vividgreen", label: "鮮やかな緑", hex: "#2FB86A", section: "fantasy" }
+        { id: "vividgreen", label: "鮮やかな緑", hex: "#2FB86A", section: "fantasy" },
+        { id: "copper", label: "銅色", hex: "#BB674C", section: "fantasy" },
+        { id: "crimson", label: "深紅", hex: "#A21844", section: "fantasy" },
+        { id: "coral", label: "コーラル", hex: "#F28B84", section: "fantasy" },
+        { id: "violet", label: "すみれ色", hex: "#7751CE", section: "fantasy" },
+        { id: "lavender", label: "ラベンダー", hex: "#B6A8E0", section: "fantasy" },
+        { id: "fuchsia", label: "フューシャ", hex: "#C3339C", section: "fantasy" },
+        { id: "turquoise", label: "ターコイズ", hex: "#31BEB5", section: "fantasy" },
+        { id: "chartreuse", label: "ライム", hex: "#AACA39", section: "fantasy" },
+        { id: "milky", label: "乳白色", hex: "#ECEBE6", section: "fantasy" }
       ]
     },
     {
@@ -135,7 +201,13 @@ window.CHARACTER_DATA = {
         { id: "thin", label: "細眉", img: "thin, fine eyebrows" },
         { id: "straight", label: "平行眉", img: "straight, horizontal flat eyebrows" },
         { id: "arched", label: "アーチ眉", img: "high, clearly arched eyebrows" },
-        { id: "worried", label: "困り眉", img: "eyebrows with inner ends raised and outer ends lowered, a worried look" }
+        { id: "worried", label: "困り眉", img: "eyebrows with inner ends raised and outer ends lowered, a worried look" },
+        { id: "short", label: "短い眉", img: "short eyebrows ending above the outer edge of the iris" },
+        { id: "long", label: "長い眉", img: "long, gently tapered eyebrows extending beyond the eyes" },
+        { id: "angled", label: "角度のある眉", img: "sharply angled eyebrows with a crisp peak" },
+        { id: "soft", label: "淡い眉", img: "lightly shaded soft eyebrows with barely defined edges" },
+        { id: "low", label: "低い眉", img: "low-set eyebrows sitting just above the eyelids" },
+        { id: "sparse", label: "まばらな眉", img: "sparse eyebrows with visible little gaps between hairs" }
       ]
     },
     {
@@ -148,7 +220,15 @@ window.CHARACTER_DATA = {
         { id: "angry", label: "怒り", img: "an angry expression with furrowed brows" },
         { id: "shy", label: "照れ", img: "a shy expression with blushing cheeks and averted gaze" },
         { id: "surprised", label: "驚き", img: "a surprised expression with wide eyes and open mouth" },
-        { id: "sad", label: "悲しみ", img: "a sad expression with teary eyes" }
+        { id: "sad", label: "悲しみ", img: "a sad expression with teary eyes" },
+        { id: "laugh", label: "目を細めた笑い", img: "warm laughter with smiling closed eyes, lifted cheeks and an open smile" },
+        { id: "smirk", label: "片側だけの笑み", img: "a restrained one-sided smirk with one mouth corner raised" },
+        { id: "pout", label: "むすっとした顔", img: "a playful pout with puffed cheeks and pursed closed lips" },
+        { id: "thinking", label: "考え込む", img: "a pensive look with a lowered gaze and gently knitted brows" },
+        { id: "disgust", label: "嫌そうな顔", img: "a look of distaste with a wrinkled nose and one corner of the upper lip raised" },
+        { id: "sleepy", label: "眠そうな顔", img: "a drowsy look with gently drooping eyelids and a small yawn" },
+        { id: "determined", label: "決意の表情", img: "a determined look with focused eyes, slightly lowered brows and a firm closed mouth" },
+        { id: "relief", label: "ほっとした顔", img: "a relieved expression with closed eyes, relaxed eyebrows and a small closed-mouth smile" }
       ]
     },
     {
@@ -160,7 +240,15 @@ window.CHARACTER_DATA = {
         { id: "scar", label: "頬の傷", img: "a thin healed scar across one cheek" },
         { id: "fang", label: "八重歯", img: "a slightly open smile showing one small pointed fang tooth" },
         { id: "blush", label: "頬の赤み", img: "naturally rosy, flushed cheeks" },
-        { id: "beard", label: "ひげ", img: "a short, neatly trimmed beard and mustache" }
+        { id: "beard", label: "ひげ", img: "a short, neatly trimmed beard and mustache" },
+        { id: "dimple", label: "えくぼ", img: "a subtle cheek dimple visible with a small closed-mouth smile" },
+        { id: "nosefreckles", label: "鼻筋のそばかす", img: "a small cluster of freckles only across the bridge of the nose" },
+        { id: "lipmole", label: "口元のほくろ", img: "a small dark beauty mark next to one corner of the mouth" },
+        { id: "browscar", label: "眉の傷", img: "a narrow healed scar cutting through one eyebrow" },
+        { id: "cheekbirthmark", label: "頬のあざ", img: "a flat muted rose birthmark on one cheek" },
+        { id: "facepaint", label: "フェイスペイント", img: "two neat painted marks on each cheek in muted blue" },
+        { id: "mustache", label: "口ひげ", img: "a neat narrow mustache above the upper lip" },
+        { id: "goatee", label: "あごひげ", img: "a short pointed goatee just below the lips" }
       ]
     },
 
@@ -190,7 +278,29 @@ window.CHARACTER_DATA = {
         { id: "twinbraids", label: "おさげ（2本）", img: "long hair in two braids hanging in front of the shoulders" },
         { id: "halfup", label: "ハーフアップ", img: "long loose hair with the upper half tied back at the crown" },
         { id: "afro", label: "アフロ", img: "a large, round afro" },
-        { id: "dreads", label: "ドレッドロックス", img: "shoulder-length dreadlocks" }
+        { id: "dreads", label: "ドレッドロックス", img: "shoulder-length dreadlocks" },
+        { id: "crew", label: "クルーカット", img: "a crew cut with a short textured top and tightly tapered sides" },
+        { id: "caesar", label: "シーザーカット", img: "a short Caesar haircut with a short horizontal fringe" },
+        { id: "fade", label: "フェード", img: "a high fade blending into short straight hair on top" },
+        { id: "quiff", label: "クイッフ", img: "a tall soft quiff swept upward and backward at the front" },
+        { id: "pompadour", label: "ポンパドール", img: "a rounded sculpted pompadour rising above shorter sides" },
+        { id: "mullet", label: "マレット", img: "a mullet with short sides and visibly long hair at the back of the neck" },
+        { id: "asymbob", label: "アシンメトリーボブ", img: "an asymmetrical bob with one side noticeably longer" },
+        { id: "lob", label: "ロングボブ", img: "a blunt long bob just grazing the collarbones" },
+        { id: "stackedbob", label: "前下がりボブ", img: "an angled bob with a short stacked back and longer front points" },
+        { id: "shag", label: "シャギー", img: "a shag haircut with soft feathered layers around the jaw and crown" },
+        { id: "hime", label: "姫カット", img: "a hime cut with straight long hair and blunt jaw-length sidelocks" },
+        { id: "bowl", label: "ボウルカット", img: "a short round bowl cut with a sharply defined straight lower edge" },
+        { id: "undercutbun", label: "アンダーカットのお団子", img: "a tight high bun and visibly shaved sides" },
+        { id: "lowbun", label: "シニヨン", img: "a neat low chignon twisted together at the nape" },
+        { id: "frenchtwist", label: "フレンチツイスト", img: "a sleek vertical French twist pinned at the back" },
+        { id: "braidcrown", label: "編み込みクラウン", img: "a single thick braid wrapped around the crown of the head" },
+        { id: "waterfall", label: "ウォーターフォール編み", img: "a waterfall braid across one side with the rest of the hair hanging loose" },
+        { id: "cornrows", label: "コーンロウ", img: "close-to-scalp cornrow braids in clear neat rows" },
+        { id: "boxbraids", label: "ボックスブレイズ", img: "shoulder-length box braids with visible squared scalp partings" },
+        { id: "bubble", label: "バブルポニーテール", img: "a ponytail divided into rounded bubble segments" },
+        { id: "fishtail", label: "フィッシュボーン", img: "a fishtail braid with an intricate compact herringbone weave" },
+        { id: "topknot", label: "高めのお団子（アップ）", img: "a loose oversized topknot with a tall vertical silhouette and a few escaped wisps" }
       ]
     },
     {
@@ -201,7 +311,13 @@ window.CHARACTER_DATA = {
         { id: "center", label: "センター分け", img: "bangs parted in the center, framing both sides of the face" },
         { id: "seethrough", label: "シースルー", img: "thin, sparse see-through bangs with the forehead partly visible" },
         { id: "none", label: "おでこ出し", img: "no bangs, hair pulled back so the whole forehead is visible" },
-        { id: "covering", label: "目隠れ", img: "long bangs falling over and covering one eye" }
+        { id: "covering", label: "目隠れ", img: "long bangs falling over and covering one eye" },
+        { id: "micro", label: "眉上ショートバング", img: "very short micro bangs high above the eyebrows" },
+        { id: "curtain", label: "カーテンバング", img: "long curtain bangs dramatically sweeping away on both sides of the face" },
+        { id: "rounded", label: "ラウンドバング", img: "rounded bangs curving down toward both temples" },
+        { id: "jagged", label: "束感バング", img: "uneven piecey bangs divided into clear pointed locks" },
+        { id: "vshape", label: "V字バング", img: "a fringe cut into a centered V point" },
+        { id: "asymmetric", label: "斜めバング", img: "a blunt fringe cut on a visible diagonal from short to long" }
       ]
     },
     {
@@ -211,7 +327,13 @@ window.CHARACTER_DATA = {
         { id: "wavy", label: "ゆるふわウェーブ", img: "medium-long hair with soft, loose waves" },
         { id: "curly", label: "強いカール", img: "medium-long hair with tight, springy curls" },
         { id: "messy", label: "くせ毛・はね毛", img: "medium-long hair that is messy and unruly with flicked-out ends" },
-        { id: "ahoge", label: "アホ毛つき", img: "medium-long straight hair with a single strand sticking up and curving from the top of the head" }
+        { id: "ahoge", label: "アホ毛つき", img: "medium-long straight hair with a single strand sticking up and curving from the top of the head" },
+        { id: "silky", label: "つやのあるストレート", img: "silky straight hair with broad soft reflected highlights" },
+        { id: "loosecurl", label: "ゆるいカール", img: "hair with broad loose ringlets that spiral at the ends" },
+        { id: "coily", label: "細かなコイル", img: "deep tightly coiled hair with small dense coils" },
+        { id: "crimp", label: "クリンプ", img: "hair in repeated tight zigzag crimps" },
+        { id: "feathered", label: "軽い毛先", img: "hair with soft airy feathered ends" },
+        { id: "wet", label: "濡れ髪風", img: "hair grouped into shiny wet-look strands" }
       ]
     },
     {
@@ -228,6 +350,15 @@ window.CHARACTER_DATA = {
         { id: "platinum", label: "プラチナブロンド", hex: "#E8DDBF", section: "natural" },
         { id: "gray", label: "白髪まじり", hex: "#8A8B8E", section: "natural" },
         { id: "white", label: "白髪", hex: "#ECEBE6", section: "natural" },
+        { id: "softblack", label: "ソフトブラック", hex: "#382C31", section: "natural" },
+        { id: "espresso", label: "エスプレッソブラウン", hex: "#45302C", section: "natural" },
+        { id: "ashbrown", label: "アッシュブラウン", hex: "#79695F", section: "natural" },
+        { id: "chestnut", label: "チェスナット", hex: "#81503C", section: "natural" },
+        { id: "copper", label: "カッパー", hex: "#AD5F43", section: "natural" },
+        { id: "strawberry", label: "ストロベリーブロンド", hex: "#CF916B", section: "natural" },
+        { id: "honey", label: "ハニーブロンド", hex: "#C9A163", section: "natural" },
+        { id: "sandy", label: "サンドブロンド", hex: "#BBAB90", section: "natural" },
+        { id: "charcoal", label: "チャコールグレー", hex: "#52505B", section: "natural" },
         { id: "silver", label: "銀", hex: "#BFC4CB", section: "fantasy" },
         { id: "red", label: "赤", hex: "#C2272D", section: "fantasy" },
         { id: "orange", label: "オレンジ", hex: "#E67A2E", section: "fantasy" },
@@ -235,7 +366,14 @@ window.CHARACTER_DATA = {
         { id: "purple", label: "紫", hex: "#7C55B5", section: "fantasy" },
         { id: "blue", label: "青", hex: "#2D58B0", section: "fantasy" },
         { id: "lightblue", label: "水色", hex: "#86C9E8", section: "fantasy" },
-        { id: "green", label: "緑", hex: "#3F8C55", section: "fantasy" }
+        { id: "green", label: "緑", hex: "#3F8C55", section: "fantasy" },
+        { id: "burgundy", label: "バーガンディ", hex: "#722B4B", section: "fantasy" },
+        { id: "navy", label: "ネイビー", hex: "#263B72", section: "fantasy" },
+        { id: "lavender", label: "ラベンダー", hex: "#AE93D8", section: "fantasy" },
+        { id: "mint", label: "ミント", hex: "#8DC7AC", section: "fantasy" },
+        { id: "teal", label: "ティール", hex: "#238189", section: "fantasy" },
+        { id: "peach", label: "ピーチ", hex: "#EDAA93", section: "fantasy" },
+        { id: "magenta", label: "マゼンタ", hex: "#BD3D8A", section: "fantasy" }
       ]
     },
 
@@ -254,17 +392,27 @@ window.CHARACTER_DATA = {
       options: [
         { id: "junihitoe", label: "十二単", img: "a late-Heian Japanese jūnihitoe court ensemble with many softly colored layered collars, long sleeves and a trailing white mo skirt", section: "heian", desc: "平安時代の女房装束" },
         { id: "sokutai", label: "束帯", img: "a late-Heian Japanese civil court sokutai with a dark round-neck outer robe, white wide trousers, black court cap and long trailing under-robe", section: "heian", desc: "平安時代の文官の正装" },
+        { id: "kariginu", label: "狩衣", img: "a Heian-period Japanese kariginu ensemble with a loose round-neck outer garment, open underarm seams, gathered sleeve cords and a tall eboshi cap", section: "heian" },
+        { id: "noshi", label: "直衣", img: "a Heian-period Japanese nōshi court ensemble with a pale round-neck robe, wide sleeves and loose hakama trousers", section: "heian" },
+        { id: "suikan", label: "水干", img: "a Heian Japanese suikan outfit with a tied collar, broad sleeves and visible knotted decorations", section: "heian" },
         { id: "tang", label: "唐の宮廷衣装", img: "a Tang-dynasty Chinese court ensemble with a short jacket, a high-waisted long skirt and a silk stole draped over both arms", section: "china", desc: "唐代の宮廷服" },
         { id: "song", label: "南宋の褙子", img: "a Southern Song Chinese ensemble with a long straight open-front beizi jacket, narrow sleeves and a wrapped skirt", section: "china", desc: "南宋の上着と巻きスカート" },
+        { id: "yuan", label: "元の帯腰の袍", img: "a Yuan-dynasty Mongol robe with fitted sleeves and a distinctive broad tightly gathered waistband", section: "china" },
         { id: "cotehardie", label: "コタルディ", img: "a late-medieval western European côte-hardie, a fitted full-length gown with close sleeves and a row of small front buttons", section: "europe", desc: "中世後期の西欧の服" },
         { id: "houppelande", label: "ウプランド", img: "an early-15th-century Burgundian houppelande with a high collar, a belted full skirt and long, wide hanging sleeves", section: "europe", desc: "中世後期のブルゴーニュ風の長衣" },
+        { id: "viking-dress", label: "北欧の肩ひも付き衣装", img: "a Viking Age Scandinavian wool strap dress over a linen underdress, fastened by two oval brooches", section: "europe" },
+        { id: "viking-tunic", label: "ヴァイキングのチュニック", img: "a Viking Age Scandinavian belted wool tunic with long sleeves, straight trousers and plain leg wraps", section: "europe" },
+        { id: "byzantine", label: "ビザンツ風の長衣", img: "a Byzantine-inspired straight-cut long tunic with vertical woven bands and a draped cloak, based on late-antique eastern Mediterranean textiles", section: "europe" },
         { id: "seljuk", label: "セルジューク朝風の宮廷衣装", img: "a medieval Iranian court ensemble inspired by Seljuq art, with a crossed-front patterned silk caftan belted at the waist, fitted trousers and soft boots", section: "middleEast", desc: "中世イランの宮廷衣装を参考にした見本" },
         { id: "mamluk", label: "マムルーク朝風の儀礼服", img: "a Mamluk-inspired ceremonial robe with a floor-length open silk layer, repeated ogival floral medallions and a plain ankle-length under-robe", section: "middleEast", desc: "中世エジプト・シリアの宮廷織物を参考にした見本" },
+        { id: "tiraz", label: "ティラーズ布の長衣", img: "an early Islamic textile-inspired long-sleeved tunic with two subtle woven upper-arm bands and a simple outer wrap", section: "middleEast" },
         { id: "oyoroi", label: "大鎧", img: "a Japanese samurai ō-yoroi with a box-shaped lacquered lamellar cuirass, broad rectangular shoulder guards, a four-sided divided skirt and a kabuto helmet", section: "samurai", desc: "大袖と四面の草摺を備えた騎馬武者の甲冑" },
         { id: "domaru", label: "胴丸", img: "a Japanese samurai dō-maru with a close-fitting wraparound lamellar cuirass fastened at the right side, a many-panel skirt and a simple kabuto helmet", section: "samurai", desc: "胴に沿って巻き、右脇で留める甲冑" },
+        { id: "haramaki", label: "腹巻（甲冑）", img: "a Japanese haramaki-style lacquered lamellar armor with a close wraparound torso and an opening up the back, plus a divided skirt", section: "samurai" },
         { id: "ahuula", label: "ʻAhu ʻula（羽根のケープ）", img: "a Native Hawaiian aliʻi ceremonial ensemble with a curved ʻahu ʻula feather cloak, natural red and yellow geometric featherwork and a plain barkcloth wrap", section: "pacific", desc: "ハワイの首長の装い" },
         { id: "pau", label: "Pāʻū（カパの巻きスカート）", img: "a Native Hawaiian pāʻū wrapped skirt in ochre kapa barkcloth, with hand-stamped geometric bands and a simple opaque neutral display top", section: "pacific", desc: "ハワイの樹皮布を使った装い" },
-        { id: "taovala", label: "Taʻovala（腰に巻く敷物）", img: "a Tongan formal ensemble with a rectangular woven pandanus taʻovala waist mat tied with a cord over a long plain tupenu wrap and a collared shirt", section: "pacific", desc: "トンガの正装に用いる腰巻き" }
+        { id: "taovala", label: "Taʻovala（腰に巻く敷物）", img: "a Tongan formal ensemble with a rectangular woven pandanus taʻovala waist mat tied with a cord over a long plain tupenu wrap and a collared shirt", section: "pacific", desc: "トンガの正装に用いる腰巻き" },
+        { id: "korowai", label: "コロワイ（マオリの外套）", img: "a Māori korowai-inspired rectangular woven flax cloak with conspicuous dark decorative tassels, displayed over a neutral plain outfit", section: "pacific" }
       ]
     },
     {
@@ -283,16 +431,28 @@ window.CHARACTER_DATA = {
         { id: "highwaist", label: "ハイウエストビキニ", section: "beach", desc: "おへそ付近まで覆うボトム", img: "a two-piece bikini with a supportive straight-edged top and conspicuously high-waisted bottoms" },
         { id: "tankini", label: "タンキニ", section: "beach", desc: "タンクトップ型の上下別水着", img: "a tankini set with a hip-length sleeveless swim tank and separate swim bottoms" },
         { id: "swimdress", label: "スイムドレス", section: "beach", desc: "スカート付きの水着", img: "a one-piece swim dress with a short flared skirt over built-in swim briefs" },
+        { id: "halter", label: "ホルターネックワンピース", img: "a one-piece swimsuit with straps tied around the back of the neck", section: "beach" },
+        { id: "oneshoulder", label: "ワンショルダー水着", img: "an asymmetrical one-piece swimsuit with exactly one wide shoulder strap", section: "beach" },
+        { id: "bandeaubikini", label: "バンドゥビキニ", img: "a two-piece swim set with a strapless tube bandeau and regular brief bottoms", section: "beach" },
+        { id: "swimskirt", label: "スイムスカートセット", img: "a sleeveless swim top and separate flared swim skirt with shorts peeking underneath", section: "beach" },
         { id: "racerback", label: "競泳用ワンピース", section: "sport", desc: "動きやすいレーサーバック", img: "a streamlined racing one-piece swimsuit with wide straps and a visible racerback cut" },
         { id: "kneeskin", label: "競泳用ニースキン", section: "sport", desc: "肩から膝上までの一体型", img: "a sleeveless competitive kneeskin swimsuit extending to just above the knees with fitted legs" },
         { id: "swimbriefs", label: "競泳ブリーフ", section: "sport", desc: "股下の短い競泳パンツ", img: "a pair of low-drag competition swim briefs with high-cut sides and a drawstring waist" },
         { id: "jammer", label: "ジャマー", section: "sport", desc: "膝上まで密着する競泳パンツ", img: "a pair of fitted racing swim jammers from the waist to just above the knee" },
+        { id: "squareleg", label: "スクエアレッグ", img: "fitted square-cut swimming trunks with very short rectangular legs", section: "sport" },
+        { id: "zipracer", label: "前開き競泳水着", img: "a sleeveless high-neck competitive swimsuit with a visible long front zipper", section: "sport" },
         { id: "trunks", label: "スイムトランクス", section: "surf", desc: "ゴムウエストの短め水着", img: "a pair of loose mid-thigh swim trunks with a gathered elastic waistband and an exterior drawstring" },
         { id: "boardshorts", label: "ボードショーツ", section: "surf", desc: "サーフィン向けの膝丈", img: "a pair of knee-length boardshorts with a flat lace-up waistband and a small flap cargo pocket" },
         { id: "rashguard", label: "ラッシュガードセット", section: "surf", desc: "長袖トップスとスイムショーツ", img: "a long-sleeved rash guard with separate mid-thigh swim shorts" },
+        { id: "surfsuit", label: "長袖サーフスーツ", img: "a long-sleeved one-piece surf swimsuit with a short front zipper and brief-cut legs", section: "surf" },
+        { id: "rashshort", label: "半袖ラッシュガードセット", img: "a short-sleeved rash guard and separate straight-leg swim shorts", section: "surf" },
+        { id: "waverash", label: "フード付きラッシュガード", img: "a hooded zip rash guard and separate knee-length boardshorts", section: "surf" },
         { id: "fullcoverage", label: "フード付きフルカバー水着", section: "coverage", desc: "頭・腕・脚まで覆う3点セット", img: "a full-coverage swim set with a separate fitted swim hood, a long-sleeved tunic and ankle-length swim leggings" },
         { id: "shorty", label: "ショーティー・ウェットスーツ", section: "coverage", desc: "半袖・膝上のネオプレンスーツ", img: "a shorty neoprene wetsuit with short sleeves, mid-thigh legs and a front zipper" },
-        { id: "wetsuit", label: "フルウェットスーツ", section: "coverage", desc: "長袖・足首丈のネオプレンスーツ", img: "a full-length neoprene wetsuit with long sleeves, ankle-length legs, a zip front and reinforced knee panels" }
+        { id: "wetsuit", label: "フルウェットスーツ", section: "coverage", desc: "長袖・足首丈のネオプレンスーツ", img: "a full-length neoprene wetsuit with long sleeves, ankle-length legs, a zip front and reinforced knee panels" },
+        { id: "swimleggings", label: "スイムレギンスセット", img: "a sleeveless swim top with separate slim ankle-length swim leggings", section: "coverage" },
+        { id: "longjohn", label: "ロングジョン・ウェットスーツ", img: "a sleeveless neoprene wetsuit with full-length legs and a chest zipper", section: "coverage" },
+        { id: "spring", label: "長袖スプリングスーツ", img: "a long-sleeved neoprene wetsuit with short mid-thigh legs and a visible zipper", section: "coverage" }
       ]
     },
     {
@@ -315,7 +475,23 @@ window.CHARACTER_DATA = {
         { id: "china", label: "チャイナ服", img: "a cheongsam (Chinese dress) with a mandarin collar and side slit" },
         { id: "robe", label: "ローブ（魔法使い風）", img: "a long, loose fantasy wizard robe with wide sleeves" },
         { id: "armor", label: "鎧", img: "fantasy knight plate armor covering the torso and arms" },
-        { id: "maid", label: "メイド服", img: "a classic maid outfit: dark dress with a white apron and white collar" }
+        { id: "maid", label: "メイド服", img: "a classic maid outfit: dark dress with a white apron and white collar" },
+        { id: "polo", label: "ポロシャツ", img: "a short-sleeved polo shirt with a soft collar and two-button placket" },
+        { id: "henley", label: "ヘンリーネック", img: "a long-sleeved henley with a round collarless neckline and three buttons" },
+        { id: "vneck", label: "Vネックニット", img: "a plain V-neck sweater with ribbed cuffs" },
+        { id: "sweatshirt", label: "スウェット", img: "a plain crew-neck sweatshirt with ribbed hem" },
+        { id: "waistcoat", label: "ベスト", img: "a fitted button-front waistcoat over a plain white shirt" },
+        { id: "knitvest", label: "ニットベスト", img: "a sleeveless V-neck sweater vest over a plain white shirt" },
+        { id: "tunic", label: "チュニック", img: "a loose longline tunic with simple three-quarter sleeves" },
+        { id: "peplum", label: "ペプラムトップス", img: "a fitted top with a short flared peplum" },
+        { id: "camisole", label: "キャミソール", img: "an opaque camisole with narrow shoulder straps" },
+        { id: "boatneck", label: "ボートネック", img: "a long-sleeved top with a broad shallow boat neckline" },
+        { id: "overalls", label: "オーバーオール", img: "a full-length pair of bib overalls with fastened shoulder straps over a plain white T-shirt" },
+        { id: "jumpsuit", label: "ジャンプスーツ", img: "a utility jumpsuit with short sleeves and straight full-length legs" },
+        { id: "shirtdress", label: "シャツワンピース", img: "a knee-length shirt dress with collar, full button placket and tie waist" },
+        { id: "pinafore", label: "ジャンパースカート", img: "a knee-length pinafore worn over a plain fitted white blouse" },
+        { id: "wrapdress", label: "ラップワンピース", img: "a knee-length wrap dress with V neckline and a side tie" },
+        { id: "smock", label: "スモック", img: "a loose work smock with gathered cuffs and front pockets" }
       ]
     },
     {
@@ -332,7 +508,19 @@ window.CHARACTER_DATA = {
         { id: "flare", label: "フレアスカート（膝丈）", img: "a knee-length flared skirt" },
         { id: "longskirt", label: "ロングスカート", img: "an ankle-length long skirt" },
         { id: "tight", label: "タイトスカート", img: "a knee-length fitted pencil skirt" },
-        { id: "hakama", label: "袴", img: "traditional Japanese hakama trousers with wide pleated legs" }
+        { id: "hakama", label: "袴", img: "traditional Japanese hakama trousers with wide pleated legs" },
+        { id: "skinny", label: "スキニーデニム", img: "a pair of tightly fitted indigo jeans with tapered ankles" },
+        { id: "flaredjeans", label: "フレアデニム", img: "a pair of indigo jeans that flare widely below the knee" },
+        { id: "chinos", label: "チノパン", img: "a pair of straight sand-colored cotton chinos with slanted hip pockets" },
+        { id: "culottes", label: "キュロット", img: "a pair of knee-length culottes with wide divided legs" },
+        { id: "bermuda", label: "バミューダパンツ", img: "a pair of tailored knee-length Bermuda shorts" },
+        { id: "leggings", label: "レギンスパンツ", img: "a pair of opaque close-fitting black full-length leggings" },
+        { id: "stirrup", label: "トレンカ", img: "a pair of fitted charcoal leggings with visible straps under the arches" },
+        { id: "skort", label: "スコート", img: "an athletic skort with a short wrap panel and built-in shorts visible at the side" },
+        { id: "denimskirt", label: "デニムスカート", img: "an indigo A-line denim skirt with a front button placket" },
+        { id: "tiered", label: "ティアードスカート", img: "an ankle-length skirt of three gathered tiers" },
+        { id: "wrapskirt", label: "ラップスカート", img: "a calf-length wrap skirt with an asymmetrical overlap and side fastening" },
+        { id: "balloonskirt", label: "バルーンスカート", img: "a knee-length balloon skirt with a rounded tucked-under hem" }
       ]
     },
     {
@@ -348,7 +536,19 @@ window.CHARACTER_DATA = {
         { id: "down", label: "ダウンジャケット", img: "a quilted puffer down jacket" },
         { id: "labcoat", label: "白衣", img: "an open white lab coat" },
         { id: "haori", label: "羽織", img: "an open traditional Japanese haori jacket" },
-        { id: "cape", label: "マント", img: "a long cape fastened at the neck, reaching the knees" }
+        { id: "cape", label: "マント", img: "a long cape fastened at the neck, reaching the knees" },
+        { id: "bomber", label: "ボンバージャケット", img: "a cropped bomber jacket with a ribbed collar, ribbed hem and front zipper" },
+        { id: "parka", label: "マウンテンパーカー", img: "a hip-length hooded mountain parka with large flap pockets" },
+        { id: "windbreaker", label: "ウィンドブレーカー", img: "a lightweight zip windbreaker with a high collar and elastic cuffs" },
+        { id: "raincoat", label: "レインコート", img: "a knee-length hooded raincoat with a single line of snap fasteners" },
+        { id: "duffle", label: "ダッフルコート", img: "a hooded duffle coat with prominent toggle fasteners" },
+        { id: "peacoat", label: "ピーコート", img: "a short double-breasted peacoat with broad notched lapels" },
+        { id: "overcoat", label: "チェスターコート", img: "a long straight single-breasted Chesterfield coat" },
+        { id: "poncho", label: "ポンチョ", img: "a draped poncho with a pointed hem and open arm sides" },
+        { id: "bolero", label: "ボレロ", img: "a short open bolero jacket ending high above the waist" },
+        { id: "fleece", label: "フリースジャケット", img: "a fleece zip jacket with a stand collar and visible soft pile" },
+        { id: "utilityvest", label: "ユーティリティベスト", img: "a sleeveless utility vest with multiple front flap pockets" },
+        { id: "quilted", label: "キルティングジャケット", img: "a collarless lightweight jacket with large diamond quilting" }
       ]
     },
     {
@@ -366,14 +566,22 @@ window.CHARACTER_DATA = {
         { id: "wireless", label: "ノンワイヤーブラ", section: "daily", desc: "ワイヤーのないやわらかいタイプ", img: "a soft wireless bra with two triangular fabric cups, a V neckline, broad soft elastic underband and shoulder straps" },
         { id: "frontclose", label: "フロントホックブラ", section: "daily", desc: "胸の中央で留めるタイプ", img: "a bra with a clearly visible clasp at the center front" },
         { id: "seamless", label: "シームレスブラ", section: "daily", desc: "縫い目を抑えた一体型", img: "a smooth seamless bra with bonded edges and broad integrated straps" },
+        { id: "tshirt", label: "Tシャツブラ", img: "a T-shirt bra with plain molded cups and smooth hidden seams", section: "daily" },
+        { id: "bralette", label: "ブラレット", img: "an unstructured triangle cotton bralette with thin straps and a narrow elastic band", section: "daily" },
+        { id: "lounge", label: "リラックスブラ", img: "a soft knit lounge bra with a wide elastic hem and scooped back", section: "daily" },
         { id: "sports", label: "スポーツブラ", section: "sport", desc: "運動時に使う幅広ストラップ", img: "a high-neck sports bra with a broad seamless front panel, wide supportive straps and a visible racerback band" },
+        { id: "zip", label: "前開きスポーツブラ", img: "a high-support sports bra with a prominent full-length front zipper", section: "sport" },
         { id: "strapless", label: "ストラップレスブラ", section: "design", desc: "肩ひものないカップ付きタイプ", img: "an opaque strapless bra with two structured cups, a wide support band and absolutely no straps" },
         { id: "demi", label: "ハーフカップブラ", section: "design", desc: "浅めのカップで上辺がゆるくカーブ", img: "a demi-cup bra with shallow rounded cups and close-set adjustable straps" },
         { id: "balconette", label: "バルコネットブラ", section: "design", desc: "横に広いネックラインと外側寄りの肩ひも", img: "a balconette bra with a nearly straight neckline, lift seams and widely spaced straps" },
         { id: "plunge", label: "プランジブラ", section: "design", desc: "中心が深いV字", img: "a plunge bra with a deeply dipping V neckline and a very low center bridge" },
         { id: "longline", label: "ロングラインブラ", section: "design", desc: "アンダーバンドがウエスト側まで長い", img: "a longline bra with molded cups and a broad structured band extending well below the bust" },
         { id: "bandeau", label: "バンドゥブラ", section: "design", desc: "肩ひものないチューブ型", img: "a strap-free bandeau bra with a straight tube-shaped fabric panel and no separate cups" },
-        { id: "bracami", label: "カップ付きキャミソール", section: "inner", desc: "ブラカップを内蔵したキャミソール", img: "a hip-length camisole with narrow straps and a built-in shelf bra" }
+        { id: "minimizer", label: "ミニマイザーブラ", img: "a minimizer bra with full-coverage low-profile cups, broad sides and wide straps", section: "design" },
+        { id: "convertible", label: "マルチウェイブラ", img: "a smooth molded bra with removable straps crossed visibly behind it", section: "design" },
+        { id: "racerback", label: "レーサーバックブラ", img: "a molded cup bra with a clearly visible Y-shaped racerback behind the cups", section: "design" },
+        { id: "bracami", label: "カップ付きキャミソール", section: "inner", desc: "ブラカップを内蔵したキャミソール", img: "a hip-length camisole with narrow straps and a built-in shelf bra" },
+        { id: "builtintank", label: "カップ付きタンクトップ", img: "a hip-length tank top with broad shoulder straps and a built-in shelf bra", section: "inner" }
       ]
     },
     {
@@ -392,13 +600,21 @@ window.CHARACTER_DATA = {
         { id: "boyshorts", label: "ボーイレッグショーツ", section: "shorts", desc: "脚ぐりが水平に近い短丈", img: "a pair of fitted boyshorts with short nearly horizontal leg openings and a smooth front" },
         { id: "seamless", label: "シームレスショーツ", section: "shorts", desc: "縫い目や段差の目立ちにくいタイプ", img: "a pair of seamless mid-rise briefs with bonded, laser-cut edges and no raised waistband" },
         { id: "thong", label: "Tバック", section: "shorts", desc: "背面が細いT字型", img: "a thong with a narrow rear panel, shown from the back in the garment sample" },
+        { id: "hipster", label: "ヒップハングショーツ", img: "a pair of hip-hugger briefs with a horizontal low-rise waistband and broad sides", section: "shorts" },
+        { id: "fullback", label: "フルバックショーツ", img: "a pair of mid-rise full-back briefs, shown from the back to make the broad rear coverage visible", section: "shorts" },
+        { id: "highcut", label: "ハイカットショーツ", img: "a pair of high-cut briefs with a tall waist and dramatically curved high leg openings", section: "shorts" },
         { id: "briefs", label: "ブリーフ", section: "briefs", desc: "前開きのある定番のブリーフ", img: "classic men's-style briefs with sharply angled leg openings, narrow hips and a subtle overlapping front fly seam" },
         { id: "boxerbriefs", label: "ボクサーパンツ", section: "briefs", desc: "太ももに沿う短丈のボクサー", img: "fitted stretch boxer briefs with a broad elastic waistband, close-cut short legs and a centered seam" },
         { id: "trunks", label: "トランクス", section: "briefs", desc: "締め付けの少ないゆったりした形", img: "loose woven boxer shorts with a gathered waistband and distinctly wide, loose mid-thigh legs" },
         { id: "longboxer", label: "ロングボクサーパンツ", section: "briefs", desc: "太もも中ほどまでのフィット型", img: "a pair of close-fitting long-leg boxer briefs reaching mid-thigh" },
         { id: "lowbriefs", label: "ローライズブリーフ", section: "briefs", desc: "腰骨の下に収まる浅ばき", img: "a pair of low-rise flyless briefs with a low waistband and high sides" },
+        { id: "meshbrief", label: "メッシュブリーフ", img: "a pair of breathable athletic briefs with fine opaque mesh panels", section: "briefs" },
+        { id: "midboxer", label: "ミドル丈ボクサー", img: "a pair of stretch boxer briefs with a medium-length inseam and a wide elastic waistband", section: "briefs" },
+        { id: "buttonboxer", label: "前開きトランクス", img: "a pair of loose cotton boxer shorts with a visible overlapping button fly", section: "briefs" },
         { id: "longjohns", label: "ロングタイツ（防寒インナー）", section: "inner", desc: "足首まで覆う防寒用の下ばき", img: "a pair of ribbed thermal long johns reaching the ankles with knitted ankle cuffs" },
-        { id: "pettipants", label: "ペチパンツ", section: "inner", desc: "スカートの下に重ねるゆったりした短丈", img: "a pair of lightweight loose pettipants with softly flared legs and an elastic waistband" }
+        { id: "pettipants", label: "ペチパンツ", section: "inner", desc: "スカートの下に重ねるゆったりした短丈", img: "a pair of lightweight loose pettipants with softly flared legs and an elastic waistband" },
+        { id: "cycle", label: "インナーショーツ（膝上）", img: "a pair of plain cycling-length base-layer shorts ending just above the knees", section: "inner" },
+        { id: "thermalshort", label: "防寒ニットショーツ", img: "a pair of high-waisted rib-knit thermal undershorts with soft knitted cuffs", section: "inner" }
       ]
     },
     {
@@ -411,7 +627,15 @@ window.CHARACTER_DATA = {
         { id: "heels", label: "パンプス・ヒール", img: "classic pointed-toe high-heel pumps" },
         { id: "sandals", label: "サンダル", img: "open-toe strap sandals" },
         { id: "geta", label: "下駄・草履", img: "traditional Japanese wooden geta sandals worn with white tabi socks" },
-        { id: "barefoot", label: "裸足", img: "bare feet with no shoes" }
+        { id: "barefoot", label: "裸足", img: "bare feet with no shoes" },
+        { id: "hightop", label: "ハイカットスニーカー", img: "high-top lace-up canvas sneakers reaching above the ankle" },
+        { id: "oxford", label: "オックスフォード", img: "Oxford shoes with closed lacing and a simple cap toe" },
+        { id: "chelsea", label: "チェルシーブーツ", img: "ankle boots with large elastic side panels" },
+        { id: "combat", label: "コンバットブーツ", img: "mid-calf lace-up military-style boots with a thick lug sole" },
+        { id: "maryjane", label: "メリージェーン", img: "low mary jane shoes with a single buckle strap across the instep" },
+        { id: "ballet", label: "バレエシューズ", img: "flat rounded ballet pumps with a small bow" },
+        { id: "mule", label: "ミュール", img: "backless closed-toe heeled mules with open heels clearly visible" },
+        { id: "rainboots", label: "レインブーツ", img: "mid-calf plain rubber Wellington boots with no laces" }
       ]
     },
     {
@@ -423,7 +647,15 @@ window.CHARACTER_DATA = {
         { id: "knee", label: "ハイソックス", img: "knee-high socks" },
         { id: "thigh", label: "ニーハイ", img: "thigh-high socks" },
         { id: "tights", label: "タイツ", img: "opaque tights covering the legs" },
-        { id: "stockings", label: "ストッキング", img: "sheer, semi-transparent stockings" }
+        { id: "stockings", label: "ストッキング", img: "sheer, semi-transparent stockings" },
+        { id: "footies", label: "フットカバー", img: "low-cut liner socks visible with simple ballet flats" },
+        { id: "ribbed", label: "リブソックス", img: "ribbed mid-calf socks with strong vertical ribs" },
+        { id: "slouch", label: "ルーズソックス", img: "loose knee-length socks gathered around the ankles" },
+        { id: "stripedsocks", label: "ラインソックス", img: "white crew socks with two bold charcoal stripes at the cuff" },
+        { id: "tabi", label: "足袋", img: "white split-toe Japanese tabi socks" },
+        { id: "legwarmers", label: "レッグウォーマー", img: "knitted leg warmers covering only the calves, with exposed pale ankles" },
+        { id: "fishnet", label: "網タイツ", img: "large-scale open diamond fishnet tights over visible pale mannequin legs" },
+        { id: "footless", label: "足首丈レギンス", img: "opaque footless ankle-length leggings stopping clearly above bare ankles" }
       ]
     },
     {
@@ -443,7 +675,27 @@ window.CHARACTER_DATA = {
         { id: "khaki", label: "カーキ", hex: "#7D7A4F" },
         { id: "blue", label: "青", hex: "#2D58B0" },
         { id: "lightblue", label: "水色", hex: "#86C9E8" },
-        { id: "purple", label: "紫", hex: "#7C55B5" }
+        { id: "purple", label: "紫", hex: "#7C55B5" },
+        { id: "ivory", label: "アイボリー", hex: "#F1E8D5" },
+        { id: "charcoal", label: "チャコール", hex: "#454655" },
+        { id: "greige", label: "グレージュ", hex: "#A99B8E" },
+        { id: "camel", label: "キャメル", hex: "#B48655" },
+        { id: "chocolate", label: "チョコレート", hex: "#553629" },
+        { id: "terracotta", label: "テラコッタ", hex: "#B95840" },
+        { id: "burgundy", label: "バーガンディ", hex: "#7D3452" },
+        { id: "coral", label: "コーラル", hex: "#EB8179" },
+        { id: "peach", label: "ピーチ", hex: "#F3B59C" },
+        { id: "mustard", label: "マスタード", hex: "#B38A2B" },
+        { id: "lemon", label: "レモン", hex: "#F3DE64" },
+        { id: "olive", label: "オリーブ", hex: "#717945" },
+        { id: "forest", label: "フォレスト", hex: "#294F41" },
+        { id: "sage", label: "セージ", hex: "#9BAD96" },
+        { id: "mint", label: "ミント", hex: "#A0D2C1" },
+        { id: "teal", label: "ティール", hex: "#24777C" },
+        { id: "turquoise", label: "ターコイズ", hex: "#37A9BA" },
+        { id: "indigo", label: "インディゴ", hex: "#4B5387" },
+        { id: "lilac", label: "ライラック", hex: "#B7A0D7" },
+        { id: "plum", label: "プラム", hex: "#65456F" }
       ]
     },
     {
@@ -460,7 +712,15 @@ window.CHARACTER_DATA = {
         { id: "dot", label: "水玉", img: "an evenly spaced polka dot pattern" },
         { id: "floral", label: "花柄", img: "a simple small floral pattern" },
         { id: "camo", label: "迷彩", img: "a camouflage pattern" },
-        { id: "japanese", label: "和柄", img: "a traditional Japanese seigaiha wave pattern" }
+        { id: "japanese", label: "和柄", img: "a traditional Japanese seigaiha wave pattern" },
+        { id: "herringbone", label: "ヘリンボーン", img: "a small angular herringbone repeat" },
+        { id: "houndstooth", label: "千鳥格子", img: "a bold classic houndstooth check repeat" },
+        { id: "gingham", label: "ギンガムチェック", img: "an even two-tone gingham check with small squares" },
+        { id: "argyle", label: "アーガイル", img: "a repeating argyle diamond motif crossed by thin lines" },
+        { id: "paisley", label: "ペイズリー", img: "a small ornamental paisley teardrop repeat" },
+        { id: "chevron", label: "シェブロン", img: "a bold repeating chevron zigzag with broad bands" },
+        { id: "stars", label: "星柄", img: "evenly spaced small five-pointed stars" },
+        { id: "asanoha", label: "麻の葉柄", img: "a traditional Japanese asanoha hemp-leaf geometric pattern" }
       ]
     },
 
@@ -479,7 +739,19 @@ window.CHARACTER_DATA = {
         { id: "hairpin", label: "ヘアピン", img: "two small hair clips on the side of the bangs" },
         { id: "catears", label: "猫耳", img: "a pair of cat ears on top of the head" },
         { id: "horns", label: "角", img: "a pair of small curved horns on top of the head" },
-        { id: "tiara", label: "ティアラ", img: "a delicate tiara" }
+        { id: "tiara", label: "ティアラ", img: "a delicate tiara" },
+        { id: "fedora", label: "フェドラハット", img: "a felt fedora with a creased crown, dented front and narrow brim" },
+        { id: "bucket", label: "バケットハット", img: "a soft bucket hat with a short downward sloping brim" },
+        { id: "cowboy", label: "カウボーイハット", img: "a western hat with a tall pinched crown and sides rolled up" },
+        { id: "bowler", label: "ボーラーハット", img: "a stiff bowler hat with a rounded dome and curled brim" },
+        { id: "newsboy", label: "キャスケット", img: "a panelled newsboy cap with a round full crown and small bill" },
+        { id: "visor", label: "サンバイザー", img: "a sports sun visor with a broad bill and an open top" },
+        { id: "bandana", label: "バンダナ", img: "a folded bandana tied around the forehead" },
+        { id: "veil", label: "ベール", img: "a sheer short veil attached at the crown and draping behind the shoulders" },
+        { id: "flowercrown", label: "花冠", img: "a crown of small fresh flowers placed around the top of the head" },
+        { id: "headscarf", label: "ヘッドスカーフ", img: "an opaque headscarf tucked around the hair and knotted below the chin" },
+        { id: "earmuffs", label: "イヤーマフ", img: "a pair of fluffy earmuffs connected by a narrow band across the head" },
+        { id: "bunnyband", label: "うさ耳カチューシャ", img: "a headband with two tall upright rabbit-ear decorations" }
       ]
     },
     {
@@ -491,7 +763,15 @@ window.CHARACTER_DATA = {
         { id: "halfrim", label: "アンダーリム", img: "half-rim glasses with frames only under the lenses" },
         { id: "sunglasses", label: "サングラス", img: "dark sunglasses" },
         { id: "monocle", label: "片眼鏡", img: "a monocle over one eye" },
-        { id: "eyepatch", label: "眼帯", img: "a plain eyepatch over one eye" }
+        { id: "eyepatch", label: "眼帯", img: "a plain eyepatch over one eye" },
+        { id: "aviator", label: "ティアドロップサングラス", img: "aviator sunglasses with distinct teardrop lenses and a double bridge" },
+        { id: "cateye", label: "キャットアイ眼鏡", img: "cat-eye glasses with sharply upswept outer corners" },
+        { id: "oval", label: "オーバル眼鏡", img: "eyeglasses with slim horizontal oval lenses" },
+        { id: "rimless", label: "リムレス眼鏡", img: "rimless glasses with tiny fastenings and no frame around the lenses" },
+        { id: "browline", label: "ブロー眼鏡", img: "browline glasses with a thick dark upper frame and light lower rims" },
+        { id: "oversized", label: "大きめ丸眼鏡", img: "oversized round glasses with thick clear frames" },
+        { id: "goggles", label: "ゴーグル", img: "protective goggles with two padded eyecups and a thick adjustable strap" },
+        { id: "visorglasses", label: "シールドサングラス", img: "wraparound shield sunglasses with one continuous dark lens" }
       ]
     },
     {
@@ -508,7 +788,19 @@ window.CHARACTER_DATA = {
         { id: "headphones", label: "ヘッドホン", img: "over-ear headphones resting around the neck" },
         { id: "gloves", label: "手袋", img: "a pair of fitted gloves, hands visible in front of the chest" },
         { id: "watch", label: "腕時計", img: "a wristwatch on the left wrist, hand raised to chest height" },
-        { id: "bag", label: "ショルダーバッグ", img: "a small shoulder bag with a strap across the body" }
+        { id: "bag", label: "ショルダーバッグ", img: "a small shoulder bag with a strap across the body" },
+        { id: "bracelet", label: "ブレスレット", img: "a simple metal bracelet on a wrist held near the chest" },
+        { id: "cuff", label: "イヤーカフ", img: "a polished ear cuff wrapped around the upper ear" },
+        { id: "brooch", label: "ブローチ", img: "a small ornamental brooch pinned to the upper chest" },
+        { id: "badge", label: "ピンバッジ", img: "two small geometric pin badges on the chest with no writing" },
+        { id: "backpack", label: "バックパック", img: "a backpack on both shoulders with its straps and side profile visible" },
+        { id: "totebag", label: "トートバッグ", img: "a plain canvas tote bag with two handles held at the side of the torso" },
+        { id: "beltbag", label: "ウエストポーチ", img: "a small zip belt bag worn around the front of the waist" },
+        { id: "suspenders", label: "サスペンダー", img: "a pair of suspenders over the shirt, with both shoulder straps clearly visible" },
+        { id: "fingerless", label: "指なし手袋", img: "a pair of fingerless gloves on hands held near the chest" },
+        { id: "pocketwatch", label: "懐中時計", img: "a closed pocket watch on a chain held up gently by one hand" },
+        { id: "armband", label: "腕章", img: "a simple solid color fabric armband around the upper arm without writing" },
+        { id: "lanyard", label: "ネックストラップ", img: "a simple neck lanyard with a plain card holder and no writing" }
       ]
     },
 
@@ -525,7 +817,19 @@ window.CHARACTER_DATA = {
         { id: "running", label: "走る", img: "running dynamically, mid-stride" },
         { id: "sitting", label: "座る", img: "sitting upright on a simple stool" },
         { id: "lookback", label: "振り返り", img: "standing with the back turned, looking back over the shoulder" },
-        { id: "jump", label: "ジャンプ", img: "jumping in the air with both arms raised" }
+        { id: "jump", label: "ジャンプ", img: "jumping in the air with both arms raised" },
+        { id: "hands-on-hips", label: "両手を腰に", img: "standing with both hands on the hips and elbows angled out" },
+        { id: "hands-behind", label: "後ろで手を組む", img: "standing upright with both hands clasped behind the back" },
+        { id: "bow", label: "お辞儀", img: "bowing forward from the waist, with both arms hanging down" },
+        { id: "kneel", label: "片膝立ち", img: "kneeling on one knee with the other foot planted on the floor" },
+        { id: "crosslegged", label: "あぐら", img: "sitting cross-legged on the floor with relaxed hands at the knees" },
+        { id: "squat", label: "しゃがむ", img: "squatting low with both feet flat and forearms resting loosely on the knees" },
+        { id: "stretch", label: "伸びをする", img: "stretching both arms straight overhead with the hands clasped" },
+        { id: "point", label: "指さし", img: "standing with one arm stretched straight out to the side and the index finger pointing" },
+        { id: "hand-chin", label: "あごに手を添える", img: "standing with one hand gently touching the underside of the chin in thought" },
+        { id: "arms-open", label: "腕を広げる", img: "standing with both arms open widely to either side and palms up" },
+        { id: "dance", label: "ダンスポーズ", img: "dancing with one arm lifted, the opposite arm extended and one bent knee" },
+        { id: "tiptoe", label: "つま先立ち", img: "standing balanced on both toes with arms held slightly apart" }
       ]
     },
     {
@@ -535,7 +839,11 @@ window.CHARACTER_DATA = {
         { id: "knee", label: "膝上", desc: "膝から上" },
         { id: "upper", label: "上半身", desc: "腰から上" },
         { id: "bust", label: "バストアップ", desc: "胸から上" },
-        { id: "face", label: "顔アップ", desc: "顔中心" }
+        { id: "face", label: "顔アップ", desc: "顔中心" },
+        { id: "profile", label: "横顔", desc: "真横から顔を描く" },
+        { id: "threequarter", label: "斜め前", desc: "斜め前から頭と上半身" },
+        { id: "rear", label: "後ろ姿", desc: "背中側から全身" },
+        { id: "lowangle", label: "あおり構図", desc: "低い視点から全身" }
       ]
     },
     {
@@ -547,7 +855,13 @@ window.CHARACTER_DATA = {
         { id: "real", label: "写実的", desc: "写真に近い" },
         { id: "chibi", label: "デフォルメ（ちびキャラ）", desc: "2〜3頭身" },
         { id: "watercolor", label: "水彩風", desc: "にじみのある淡い塗り" },
-        { id: "pixel", label: "ドット絵", desc: "レトロゲーム風" }
+        { id: "pixel", label: "ドット絵", desc: "レトロゲーム風" },
+        { id: "ink", label: "インク画", desc: "白黒の輪郭とハッチング" },
+        { id: "manga", label: "モノクロ漫画調", desc: "網点とメリハリのある線" },
+        { id: "pastel", label: "パステル画", desc: "やわらかい色粉の質感" },
+        { id: "gouache", label: "ガッシュ", desc: "不透明な絵の具とマットな発色" },
+        { id: "cutpaper", label: "切り絵風", desc: "紙を重ねた輪郭と形" },
+        { id: "lowpoly", label: "ローポリ3D風", desc: "少ないポリゴンで表現" }
       ]
     },
     {
@@ -559,7 +873,13 @@ window.CHARACTER_DATA = {
         { id: "city", label: "街中" },
         { id: "nature", label: "自然・森" },
         { id: "fantasy", label: "ファンタジー" },
-        { id: "night", label: "夜景" }
+        { id: "night", label: "夜景" },
+        { id: "studio", label: "撮影スタジオ", desc: "無地の背景紙と柔らかい照明" },
+        { id: "coast", label: "海辺", desc: "砂浜と静かな海" },
+        { id: "snowfield", label: "雪原", desc: "広い雪景色" },
+        { id: "library", label: "図書館", desc: "本棚の並ぶ屋内" },
+        { id: "ruins", label: "遺跡", desc: "石造りのアーチや柱" },
+        { id: "scifi", label: "宇宙ステーション", desc: "窓の向こうに星が見える通路" }
       ]
     }
   ]

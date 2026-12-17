@@ -58,3 +58,9 @@ npm run deploy         # 公開（https://character-builder.<アカウント>.wo
 - セルジューク朝とマムルーク朝の服。[メトロポリタン美術館「Court and Cosmos」](https://www.metmuseum.org/met-publications/court-and-cosmos)・[マムルーク朝の絹織物解説](https://resources.metmuseum.org/resources/metpublications/pdf/Masterpieces_from_the_Department_of_Islamic_Art_in_The_Metropolitan_Museum_of_Art.pdf#page=183)
 - 大鎧と胴丸。[メトロポリタン美術館「Armor (Yoroi)」](https://www.metmuseum.org/art/collection/search/35694)・[「Art of the Samurai」](https://resources.metmuseum.org/resources/metpublications/pdf/Art_of_the_Samurai_Japanese_Arms_and_Armor_1156_1868.pdf#page=52)
 - ハワイとトンガの服。[ビショップ博物館の ʻAhu ʻula](https://www.bishopmuseum.org/explore/ethnology/)・[スミソニアンのカパの資料](https://collections.si.edu/search/detail/edanmdm:nmnhanthropology_8459187)・[テ・パパの Taʻovala](https://collections.tepapa.govt.nz/object/148269)
+
+- 狩衣などの平安装束。[京都市「平安時代の服装」](https://www2.city.kyoto.lg.jp/somu/rekishi/fm/nenpyou/htmlsheet/bunka03)・[京都国立博物館「公家男性の服飾と決まりごと」](https://www.kyohaku.go.jp/jp/learn/home/dictio/senshoku/203/)
+- 元代の衣服。[メトロポリタン美術館「The World of Khubilai Khan」](https://www.metmuseum.org/exhibitions/listings/2010/khubilai-khan)
+- ヴァイキング時代の衣服。[デンマーク国立博物館「Clothes and jewellery」](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-people/clothes-and-jewellery/)
+- ビザンツと初期イスラム圏の衣服。[メトロポリタン美術館「Costume Styles」](https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/topical-essays/posts/costume-styles)・[「Early Islamic Textiles」](https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/topical-essays/posts/inscribed-garments)
+- コロワイ。[テ・パパ「Korowai」](https://collections.tepapa.govt.nz/object/65148)

@@ -556,7 +556,8 @@
   }
 
   /* ---------- 操作ボタン ---------- */
-  var ONE_PIECE_TOPS = ["onepiece", "longdress", "kimono", "china", "robe", "maid"];
+  var ONE_PIECE_TOPS = ["onepiece", "longdress", "kimono", "china", "robe", "maid",
+    "overalls", "jumpsuit", "shirtdress", "pinafore", "wrapdress"];
 
   function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
 
