@@ -3,7 +3,7 @@
 キャラクタービルダーの選択肢に表示するサンプル画像を、画像生成AIで作成するための指示書です。
 このファイルは `npm run guide`（`scripts/generate-image-guide.js`）で `public/js/data.js` から自動生成しています。選択肢を増減したら再生成してください。
 
-- 作成枚数：**468 枚**（25 カテゴリ）
+- 作成枚数：**537 枚**（27 カテゴリ）
 - 色見本で選ぶ項目（髪の色・目の色・肌の色・服の色）と、「なし」の選択肢には画像は不要です。
 
 ## 人からの作画指示
@@ -87,7 +87,7 @@ a smooth, featureless light-gray mannequin with standard adult proportions (no f
 | `legs` | 腰〜足先・斜め前 | 靴下・レッグウェア |
 | `species` | 頭〜膝・斜め前（耳・翼・尾まで） | 種族 |
 | `historicalOutfit` | 全身・斜め前（衣装を着せたグレーのマネキン） | 時代衣装・民族衣装（一式） |
-| `flatLay` | 平置き・真上（衣類のみ） | 水着、下着（ブラジャー・カップ付きインナー）、下着（ショーツ・パンツ） |
+| `flatLay` | 平置き・真上（衣類のみ） | 水着、下着（ブラジャー・カップ付きインナー）、下着（ショーツ・パンツ）、下着（コルセット）、下着（ガーターベルト・ガーター） |
 | `swatch` | 布地のアップ（柄見本） | 柄 |
 
 ## 5. 仕上がりの確認ポイント
@@ -1887,7 +1887,7 @@ A smooth, featureless light-gray mannequin with standard adult proportions (no f
 No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
 ```
 
-#### 水着（カテゴリID: `swimwear` / 28枚 / 構図: 平置き・真上（衣類のみ））
+#### 水着（カテゴリID: `swimwear` / 56枚 / 構図: 平置き・真上（衣類のみ））
 
 **ワンピース水着** → `public/images/swimwear/onepiece.webp`
 
@@ -1979,6 +1979,78 @@ Show a sleeveless swim top and separate flared swim skirt with shorts peeking un
 No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
 ```
 
+**サイドリボンビキニ** → `public/images/swimwear/tie-side.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a bikini with a camisole-style top and swim briefs tied with visible bows at both hips. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ホルターネックビキニ** → `public/images/swimwear/halter-bikini.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a halter bikini with broad fabric ties at the neck and plain mid-rise swim briefs. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ラップビキニ** → `public/images/swimwear/wrap-bikini.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a bikini set with a cross-front wrap top and high-rise swim briefs. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**スポーツビキニ** → `public/images/swimwear/sport-bikini.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a sporty bikini with a broad underband and fitted square-leg swim shorts. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**フリルビキニ** → `public/images/swimwear/ruffle-bikini.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show an off-the-shoulder bikini with a broad ruffle across the top and separate swim briefs. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**レトロワンピース水着** → `public/images/swimwear/retro-onepiece.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a retro one-piece swimsuit with contrast piping, sweetheart neckline and boy-leg cut. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**深い背中開きワンピース** → `public/images/swimwear/scoopback.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a one-piece swimsuit with a deep U-shaped scoop back, displayed from the back. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**キーホールワンピース** → `public/images/swimwear/keyhole.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a one-piece swimsuit with a high neck and a small teardrop-shaped keyhole below the collar. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
 **競泳用ワンピース** → `public/images/swimwear/racerback.webp`
 
 ```
@@ -2030,6 +2102,69 @@ No text, no letters, no labels, no logos, no watermark, no signature, no frame o
 Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
 Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
 Show a sleeveless high-neck competitive swimsuit with a visible long front zipper. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**細ストラップ競泳水着** → `public/images/swimwear/thinstrap-racer.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a racing one-piece swimsuit with two narrow shoulder straps and a high-cut leg. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ダブルストラップ競泳水着** → `public/images/swimwear/double-strap.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a competitive one-piece swimsuit with two parallel thin straps on each shoulder. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**オープンバック競泳水着** → `public/images/swimwear/openback-racer.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a competition one-piece swimsuit with a large round back opening and a single horizontal joining strap above it, displayed from the back. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**水球用ワンピース** → `public/images/swimwear/waterpolo.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a high-collared water polo swimsuit with broad armholes and a prominent back zipper, displayed from the back. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**アクアフィットネス水着** → `public/images/swimwear/aquafit.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a short-sleeved one-piece aqua-fitness suit with short legs and a contrast front zipper. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ミドル丈ジャマー** → `public/images/swimwear/midjammer.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a pair of fitted mid-thigh swim jammers with a wide elastic waist and a contrast side stripe. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**抵抗トレーニング用スイムショーツ** → `public/images/swimwear/dragshorts.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a pair of loose swim training drag shorts with a visibly coarse mesh outer shell over an opaque inner lining. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
 No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
 ```
 
@@ -2087,6 +2222,69 @@ Show a hooded zip rash guard and separate knee-length boardshorts. Use plain neu
 No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
 ```
 
+**ショート丈スイムショーツ** → `public/images/swimwear/quickdry-short.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a pair of short quick-drying swim shorts with a gathered waist and short rounded legs. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**水陸両用ハイブリッドショーツ** → `public/images/swimwear/hybrid-short.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a pair of straight hybrid swim shorts with chino-style pockets, belt loops and a flat waistband. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**スカラップボードショーツ** → `public/images/swimwear/scallop-board.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a pair of boardshorts with an obvious side scallop hem, contrasting piping and a flat laced waist. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ハイライズボードショーツ** → `public/images/swimwear/highrise-board.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a pair of high-waisted boardshorts with a broad shaped waist and mid-thigh legs. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**クロップドラッシュガードセット** → `public/images/swimwear/crop-rash.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a cropped long-sleeve rash guard and separate high-rise swim shorts. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**前開きスイムシャツセット** → `public/images/swimwear/zip-swimshirt.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a short-sleeve swim shirt with a full-length separating front zipper and separate straight swim shorts. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ノースリーブサーフスーツ** → `public/images/swimwear/sleeveless-surf.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a sleeveless surf one-piece in smooth swim fabric with a front half-zip and fitted mid-thigh legs. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
 **フード付きフルカバー水着** → `public/images/swimwear/fullcoverage.webp`
 
 ```
@@ -2138,6 +2336,60 @@ No text, no letters, no labels, no logos, no watermark, no signature, no frame o
 Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
 Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
 Show a long-sleeved neoprene wetsuit with short mid-thigh legs and a visible zipper. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**七分丈フルカバー水着** → `public/images/swimwear/capri-cover.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a long-sleeve swim tunic and separate calf-length capri swim leggings with a compact swim cap. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**フレアチュニック水着** → `public/images/swimwear/flared-cover.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a long-sleeved swim tunic with a visibly flared knee-length skirt and separate full-length swim leggings. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**フード一体型ウェットスーツ** → `public/images/swimwear/hooded-wetsuit.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a full-length neoprene wetsuit with a permanently attached hood, long sleeves and reinforced knees. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ツーピース・ウェットスーツ** → `public/images/swimwear/two-piece-wetsuit.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a two-piece neoprene diving suit with separate zip-front jacket and full-leg sleeveless long john. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**背面ファスナー・ウェットスーツ** → `public/images/swimwear/backzip-wetsuit.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a full-leg long-sleeved neoprene wetsuit with a central back zipper and visibly long pull cord, displayed from the back. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**半袖フルレッグ・ウェットスーツ** → `public/images/swimwear/shortsleeve-full.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a short-sleeved neoprene wetsuit with ankle-length legs and contrasting knee patches. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
 No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
 ```
 
@@ -2849,7 +3101,7 @@ A smooth, featureless light-gray mannequin with standard adult proportions (no f
 No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
 ```
 
-#### 下着（ブラジャー・カップ付きインナー）（カテゴリID: `bra` / 20枚 / 構図: 平置き・真上（衣類のみ））
+#### 下着（ブラジャー・カップ付きインナー）（カテゴリID: `bra` / 34枚 / 構図: 平置き・真上（衣類のみ））
 
 **ブラジャー（スタンダード）** → `public/images/bra/standard.webp`
 
@@ -2914,6 +3166,51 @@ Show a soft knit lounge bra with a wide elastic hem and scooped back. Use plain 
 No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
 ```
 
+**脇ホックブラ** → `public/images/bra/side-hook.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a soft bra with the fastening shown clearly on one wide side panel. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**リブコットンブラ** → `public/images/bra/cotton-rib.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a cotton bra with vertical ribbed knit, softly seamed cups and a narrow band. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**授乳用ブラ** → `public/images/bra/nursing.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a plain nursing bra with two distinct release clips where the cups meet the shoulder straps. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**取り外しパッド付きブラ** → `public/images/bra/pad-pocket.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a soft pull-on bra with removable pads, one plain removable pad laid beside it. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**クロスフロントブラ** → `public/images/bra/cross-wrap.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a cross-front wrap bra with two smooth overlapping fabric panels. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
 **スポーツブラ** → `public/images/bra/sports.webp`
 
 ```
@@ -2929,6 +3226,33 @@ No text, no letters, no labels, no logos, no watermark, no signature, no frame o
 Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
 Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
 Show a high-support sports bra with a prominent full-length front zipper. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**メッシュバック・スポーツブラ** → `public/images/bra/mesh-back.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a sports bra with a distinct fine gray mesh ventilation panel across the upper back, displayed from the back. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ハイネックスポーツブラ** → `public/images/bra/highneck-sport.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a high-neck sports bra with a broad bottom band and firm wide shoulder straps. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**長めの前開きスポーツブラ** → `public/images/bra/longline-zip-sport.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a longline sports bra with an extended ribbed bottom band and a full separating front zipper. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
 No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
 ```
 
@@ -3013,6 +3337,42 @@ Show a molded cup bra with a clearly visible Y-shaped racerback behind the cups.
 No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
 ```
 
+**プッシュアップブラ** → `public/images/bra/pushup.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a push-up bra with deep molded cups and visible padded lower edges. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ホルターネックブラ** → `public/images/bra/halterneck.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a halter-neck bra with a single broad strap forming an uninterrupted loop above the cups. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ワンショルダーブラ** → `public/images/bra/onestrap.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show an asymmetrical bra with exactly one broad diagonal shoulder strap. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**スクエアネックブラ** → `public/images/bra/square-neck.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a soft square-neck bra with straight broad straps and a square neckline. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
 **カップ付きキャミソール** → `public/images/bra/bracami.webp`
 
 ```
@@ -3031,7 +3391,25 @@ Show a hip-length tank top with broad shoulder straps and a built-in shelf bra. 
 No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
 ```
 
-#### 下着（ショーツ・パンツ）（カテゴリID: `underwear` / 21枚 / 構図: 平置き・真上（衣類のみ））
+**カップ付き半袖インナー** → `public/images/bra/bra-tee.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a fitted short-sleeve undershirt with subtle built-in bra-cup seams and an opaque scoop neckline. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**カップ付きスリップ** → `public/images/bra/bra-slip.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show an opaque knee-length slip with built-in cups, a straight hem and narrow straps. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+#### 下着（ショーツ・パンツ）（カテゴリID: `underwear` / 34枚 / 構図: 平置き・真上（衣類のみ））
 
 **ショーツ（レギュラー）** → `public/images/underwear/shorts.webp`
 
@@ -3114,6 +3492,51 @@ Show a pair of high-cut briefs with a tall waist and dramatically curved high le
 No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
 ```
 
+**タンガ** → `public/images/underwear/tanga.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a tanga with narrow sides and a tapered V-shaped rear panel, displayed from the back. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ハイライズTバック** → `public/images/underwear/high-thong.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a high-rise thong with a visibly deep waistband and a narrow T-shaped rear panel, displayed from the back. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**サイドストリングショーツ** → `public/images/underwear/string-bikini.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a pair of low-rise briefs with two thin elastic side straps and a plain opaque front panel. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ハイウエストボーイレッグ** → `public/images/underwear/high-boyshorts.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a pair of high-waisted boyshorts with a deep waistband and short square leg hems. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**吸水ショーツ** → `public/images/underwear/absorbent.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a pair of absorbent full-coverage briefs with a visibly longer inner gusset panel, displayed neatly inside out. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
 **ブリーフ** → `public/images/underwear/briefs.webp`
 
 ```
@@ -3186,6 +3609,42 @@ Show a pair of loose cotton boxer shorts with a visible overlapping button fly. 
 No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
 ```
 
+**サポートブリーフ** → `public/images/underwear/high-support.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a pair of support briefs with a wide elastic waistband and shaped double-layer support panels. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**スポーツサポーター** → `public/images/underwear/athletic-supporter.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show an athletic supporter with a wide elastic waistband, opaque support pouch and two flat rear support straps. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ニットトランクス** → `public/images/underwear/knit-boxer.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a pair of loose knitted boxer shorts with a soft drape and a simple elastic waist. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**立体フロントボクサー** → `public/images/underwear/pouch-boxer.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a pair of close-fit boxer briefs with distinct contoured front seams and short straight legs. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
 **ロングタイツ（防寒インナー）** → `public/images/underwear/longjohns.webp`
 
 ```
@@ -3219,6 +3678,172 @@ No text, no letters, no labels, no logos, no watermark, no signature, no frame o
 Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
 Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
 Show a pair of high-waisted rib-knit thermal undershorts with soft knitted cuffs. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ひびきにくいインナーショーツ** → `public/images/underwear/smoothing-short.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a pair of smooth mid-thigh base-layer shorts with bonded leg edges and no prominent seams. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**七分丈の防寒インナー** → `public/images/underwear/thermal-capri.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a pair of thermal base-layer bottoms in rib knit with cuffs ending at mid-calf. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ブルマー型ペチパンツ** → `public/images/underwear/bloomers.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a pair of lightweight bloomer-style undershorts with full gathered legs and elasticized hems. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**キュロット型ペチパンツ** → `public/images/underwear/divided-slip.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a pair of knee-length divided-slip pettipants with softly flared legs and a thin smooth waistband. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+#### 下着（コルセット）（カテゴリID: `corset` / 8枚 / 構図: 平置き・真上（衣類のみ））
+
+**アンダーバストコルセット** → `public/images/corset/underbust.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show an underbust corset with a curved upper edge, fitted waist, vertical boning channels and front metal busk. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**オーバーバストコルセット** → `public/images/corset/overbust.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show an overbust corset with a structured sweetheart neckline, opaque panels and visible boning seams. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ロングラインコルセット** → `public/images/corset/longline.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a longline boned corset with a low curved hem extending over the upper hips. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ウエストコルセット（短丈）** → `public/images/corset/waspie.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a short waspie waist corset with an hourglass outline, short vertical boning and a compact center clasp. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**背面編み上げコルセット** → `public/images/corset/lace-back.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a short underbust corset with clear crossed rear lacing through metal eyelets, displayed from the back. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**前開きコルセット** → `public/images/corset/zip.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a smooth underbust corset with a prominent full-length separating front zipper and plain opaque side panels. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ストレッチウエストニッパー** → `public/images/corset/elastic.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a flexible elastic waist cincher with broad stretch panels, short flexible stays and rows of front hooks. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**肩ひも付きコルセット** → `public/images/corset/shoulder.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a corset vest with two adjustable shoulder straps, opaque structured panels and a straight front closure. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+#### 下着（ガーターベルト・ガーター）（カテゴリID: `garter` / 6枚 / 構図: 平置き・真上（衣類のみ））
+
+**4ストラップ・ガーターベルト** → `public/images/garter/classic-four.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a classic waist-worn garter belt with exactly four adjustable stocking straps and visible metal clips. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**幅広6ストラップ・ガーターベルト** → `public/images/garter/wide-six.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a broad-panel garter belt with six short adjustable straps and simple stocking clips. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**ハイウエスト8ストラップ・ガーターベルト** → `public/images/garter/high-eight.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a high-waisted garter belt with a deep opaque waist panel and eight short clip straps. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**細幅ガーターベルト** → `public/images/garter/minimal.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a minimalist thin elastic garter belt with a narrow waist band and four slim adjustable straps. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**着脱式ストラップ・ガーターベルト** → `public/images/garter/detachable.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a garter belt with detachable stocking straps, with two of the removable straps laid neatly beside the belt. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
+No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
+```
+
+**レッグガーター** → `public/images/garter/leg-bands.webp`
+
+```
+Clean, neutral character reference illustration for a selection catalog. Simple digital illustration with uniform thin dark-gray outlines and soft flat shading (one shadow tone). Use clean 2D anime character design with natural proportions and simplified facial features. For feminine-presenting characters, use gently rounded features and expressive eyes for a cute anime look. Avoid realistic portrait rendering, heavy detail and extreme exaggeration. Plain solid light gray background (#F2F3F5) with no gradient, no scenery and no props. Even, soft front lighting. Subject centered with comfortable margins. Square 1:1 image.
+Straight overhead flat lay on the background, with every unworn piece fully visible and separated by a little space.
+Show a pair of elastic leg garters with simple fabric bands, each secured by a small buckle. Use plain neutral colored opaque fabric and clear seams. Show only the unworn garment or complete set, without a person, mannequin or hanger.
 No text, no letters, no labels, no logos, no watermark, no signature, no frame or border, no extra people, no background objects, no patterns on clothing unless specified.
 ```
 

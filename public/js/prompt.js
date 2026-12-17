@@ -305,7 +305,35 @@
       "swimleggings": "a sleeveless swim top with separate slim ankle-length swim leggings",
       "zipracer": "a sleeveless high-neck competitive swimsuit with a visible long front zipper",
       "longjohn": "a sleeveless neoprene wetsuit with full-length legs and a chest zipper",
-      "spring": "a long-sleeved neoprene wetsuit with short mid-thigh legs and a visible zipper"
+      "spring": "a long-sleeved neoprene wetsuit with short mid-thigh legs and a visible zipper",
+      "tie-side": "a bikini with a camisole-style top and swim briefs tied with visible bows at both hips",
+      "halter-bikini": "a halter bikini with broad fabric ties at the neck and plain mid-rise swim briefs",
+      "wrap-bikini": "a bikini set with a cross-front wrap top and high-rise swim briefs",
+      "sport-bikini": "a sporty bikini with a broad underband and fitted square-leg swim shorts",
+      "ruffle-bikini": "an off-the-shoulder bikini with a broad ruffle across the top and separate swim briefs",
+      "retro-onepiece": "a retro one-piece swimsuit with contrast piping, sweetheart neckline and boy-leg cut",
+      "scoopback": "a one-piece swimsuit with a deep U-shaped scoop back",
+      "keyhole": "a one-piece swimsuit with a high neck and a small teardrop-shaped keyhole below the collar",
+      "thinstrap-racer": "a racing one-piece swimsuit with two narrow shoulder straps and a high-cut leg",
+      "double-strap": "a competitive one-piece swimsuit with two parallel thin straps on each shoulder",
+      "openback-racer": "a competition one-piece swimsuit with a large round back opening and a single horizontal joining strap above it",
+      "waterpolo": "a high-collared water polo swimsuit with broad armholes and a prominent back zipper",
+      "aquafit": "a short-sleeved one-piece aqua-fitness suit with short legs and a contrast front zipper",
+      "midjammer": "a pair of fitted mid-thigh swim jammers with a wide elastic waist and a contrast side stripe",
+      "dragshorts": "a pair of loose swim training drag shorts with a visibly coarse mesh outer shell over an opaque inner lining",
+      "quickdry-short": "a pair of short quick-drying swim shorts with a gathered waist and short rounded legs",
+      "hybrid-short": "a pair of straight hybrid swim shorts with chino-style pockets, belt loops and a flat waistband",
+      "scallop-board": "a pair of boardshorts with an obvious side scallop hem, contrasting piping and a flat laced waist",
+      "highrise-board": "a pair of high-waisted boardshorts with a broad shaped waist and mid-thigh legs",
+      "crop-rash": "a cropped long-sleeve rash guard and separate high-rise swim shorts",
+      "zip-swimshirt": "a short-sleeve swim shirt with a full-length separating front zipper and separate straight swim shorts",
+      "sleeveless-surf": "a sleeveless surf one-piece in smooth swim fabric with a front half-zip and fitted mid-thigh legs",
+      "capri-cover": "a long-sleeve swim tunic and separate calf-length capri swim leggings with a compact swim cap",
+      "flared-cover": "a long-sleeved swim tunic with a visibly flared knee-length skirt and separate full-length swim leggings",
+      "hooded-wetsuit": "a full-length neoprene wetsuit with a permanently attached hood, long sleeves and reinforced knees",
+      "two-piece-wetsuit": "a two-piece neoprene diving suit with separate zip-front jacket and full-leg sleeveless long john",
+      "backzip-wetsuit": "a full-leg long-sleeved neoprene wetsuit with a central back zipper and visibly long pull cord",
+      "shortsleeve-full": "a short-sleeved neoprene wetsuit with ankle-length legs and contrasting knee patches"
     },
     costume: {
       junihitoe: "a late-Heian Japanese jūnihitoe court ensemble with many softly colored layered collars, long sleeves and a trailing white mo skirt",
@@ -353,7 +381,21 @@
       "racerback": "a molded cup bra with a clearly visible Y-shaped racerback behind the cups",
       "lounge": "a soft knit lounge bra with a wide elastic hem and scooped back",
       "zip": "a high-support sports bra with a prominent full-length front zipper",
-      "builtintank": "a hip-length tank top with broad shoulder straps and a built-in shelf bra"
+      "builtintank": "a hip-length tank top with broad shoulder straps and a built-in shelf bra",
+      "pushup": "a push-up bra with deep molded cups and visible padded lower edges",
+      "halterneck": "a halter-neck bra with a single broad strap forming an uninterrupted loop above the cups",
+      "onestrap": "an asymmetrical bra with exactly one broad diagonal shoulder strap",
+      "square-neck": "a soft square-neck bra with straight broad straps and a square neckline",
+      "side-hook": "a soft bra with the fastening shown clearly on one wide side panel",
+      "cotton-rib": "a cotton bra with vertical ribbed knit, softly seamed cups and a narrow band",
+      "nursing": "a plain nursing bra with two distinct release clips where the cups meet the shoulder straps",
+      "pad-pocket": "a soft pull-on bra with removable pads",
+      "cross-wrap": "a cross-front wrap bra with two smooth overlapping fabric panels",
+      "mesh-back": "a sports bra with a distinct fine gray mesh ventilation panel across the upper back",
+      "highneck-sport": "a high-neck sports bra with a broad bottom band and firm wide shoulder straps",
+      "longline-zip-sport": "a longline sports bra with an extended ribbed bottom band and a full separating front zipper",
+      "bra-tee": "a fitted short-sleeve undershirt with subtle built-in bra-cup seams and an opaque scoop neckline",
+      "bra-slip": "an opaque knee-length slip with built-in cups, a straight hem and narrow straps"
     },
     underwear: {
       none: "",
@@ -377,7 +419,20 @@
       "meshbrief": "a pair of breathable athletic briefs with fine opaque mesh panels",
       "midboxer": "a pair of stretch boxer briefs with a medium-length inseam and a wide elastic waistband",
       "buttonboxer": "a pair of loose cotton boxer shorts with a visible overlapping button fly",
-      "thermalshort": "a pair of high-waisted rib-knit thermal undershorts with soft knitted cuffs"
+      "thermalshort": "a pair of high-waisted rib-knit thermal undershorts with soft knitted cuffs",
+      "tanga": "a tanga with narrow sides and a tapered V-shaped rear panel",
+      "high-thong": "a high-rise thong with a visibly deep waistband and a narrow T-shaped rear panel",
+      "string-bikini": "a pair of low-rise briefs with two thin elastic side straps and a plain opaque front panel",
+      "high-boyshorts": "a pair of high-waisted boyshorts with a deep waistband and short square leg hems",
+      "absorbent": "a pair of absorbent full-coverage briefs with a visibly longer inner gusset panel",
+      "high-support": "a pair of support briefs with a wide elastic waistband and shaped double-layer support panels",
+      "athletic-supporter": "an athletic supporter with a wide elastic waistband, opaque support pouch and two flat rear support straps",
+      "knit-boxer": "a pair of loose knitted boxer shorts with a soft drape and a simple elastic waist",
+      "pouch-boxer": "a pair of close-fit boxer briefs with distinct contoured front seams and short straight legs",
+      "smoothing-short": "a pair of smooth mid-thigh base-layer shorts with bonded leg edges and no prominent seams",
+      "thermal-capri": "a pair of thermal base-layer bottoms in rib knit with cuffs ending at mid-calf",
+      "bloomers": "a pair of lightweight bloomer-style undershorts with full gathered legs and elasticized hems",
+      "divided-slip": "a pair of knee-length divided-slip pettipants with softly flared legs and a thin smooth waistband"
     },
     tops: {
       tshirt: "a plain crew-neck T-shirt", shirt: "a collared button-up shirt", blouse: "a soft blouse with a small frilled collar",
@@ -438,6 +493,26 @@
       "fleece": "a fleece zip jacket with a stand collar and visible soft pile",
       "utilityvest": "a sleeveless utility vest with multiple front flap pockets",
       "quilted": "a collarless lightweight jacket with large diamond quilting"
+    },
+    corset: {
+      none: "",
+      "underbust": "an underbust corset with a curved upper edge, fitted waist, vertical boning channels and front metal busk",
+      "overbust": "an overbust corset with a structured sweetheart neckline, opaque panels and visible boning seams",
+      "longline": "a longline boned corset with a low curved hem extending over the upper hips",
+      "waspie": "a short waspie waist corset with an hourglass outline, short vertical boning and a compact center clasp",
+      "lace-back": "a short underbust corset with clear crossed rear lacing through metal eyelets",
+      "zip": "a smooth underbust corset with a prominent full-length separating front zipper and plain opaque side panels",
+      "elastic": "a flexible elastic waist cincher with broad stretch panels, short flexible stays and rows of front hooks",
+      "shoulder": "a corset vest with two adjustable shoulder straps, opaque structured panels and a straight front closure"
+    },
+    garter: {
+      none: "",
+      "classic-four": "a classic waist-worn garter belt with exactly four adjustable stocking straps and visible metal clips",
+      "wide-six": "a broad-panel garter belt with six short adjustable straps and simple stocking clips",
+      "high-eight": "a high-waisted garter belt with a deep opaque waist panel and eight short clip straps",
+      "minimal": "a minimalist thin elastic garter belt with a narrow waist band and four slim adjustable straps",
+      "detachable": "a garter belt with detachable stocking straps",
+      "leg-bands": "a pair of elastic leg garters with simple fabric bands, each secured by a small buckle"
     },
     legwear: {
       none: "", ankle: "ankle socks", crew: "crew socks", knee: "knee-high socks", thigh: "thigh-high socks",
@@ -681,7 +756,10 @@
     if (outfit) out.push(S + " " + P.be + " wearing " + outfit + ".");
     else if (upper) out.push(S + " " + P.be + " wearing " + upper + (bottoms ? ", paired with " + bottoms : "") + ".");
     else if (bottoms) out.push(S + " " + P.be + " wearing " + bottoms + ".");
-    var undergarments = list([ph("bra", one("bra")), ph("underwear", one("underwear"))]);
+    var undergarments = list([
+      ph("bra", one("bra")), ph("underwear", one("underwear")),
+      ph("corset", one("corset")), ph("garter", one("garter"))
+    ]);
     if (undergarments) out.push(cap(P.poss) + " undergarments include " + undergarments + ".");
     // 足元は別の文にして、服の説明と混ざらないようにする
     var feet = [ph("legwear", one("legwear")), ph("shoes", one("shoes"))];
