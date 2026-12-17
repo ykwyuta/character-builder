@@ -556,9 +556,6 @@
   }
 
   /* ---------- 操作ボタン ---------- */
-  var ONE_PIECE_TOPS = ["onepiece", "longdress", "kimono", "china", "robe", "maid",
-    "overalls", "jumpsuit", "shirtdress", "pinafore", "wrapdress"];
-
   function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
 
   $("btn-random").addEventListener("click", function () {
@@ -570,14 +567,14 @@
     randomCats.forEach(function (c) {
       if (!allFilled && state[c.id] != null) return;
       // 地毛・現実的な色がある項目は、おまかせではそちらから選ぶ
-      var pool = c.sections ? c.options.filter(function (o) { return o.section === "natural"; }) : c.options;
-      var o = pick(pool);
+      var natural = c.options.filter(function (o) { return o.section === "natural"; });
+      var o = pick(natural.length ? natural : c.options);
       state[c.id] = c.multi ? [o.id] : o.id;
     });
     // 上下一体のトップスとボトムスの整合をとる
     if (!outfitSelected) {
-      var tops = state.tops;
-      if (ONE_PIECE_TOPS.indexOf(tops) !== -1) state.bottoms = "none";
+      var top = catById.tops.optById[state.tops];
+      if (top && top.onePiece) state.bottoms = "none";
       else if (state.bottoms === "none") state.bottoms = pick(catById.bottoms.options.filter(function (o) { return !o.none; })).id;
     }
     commit();
